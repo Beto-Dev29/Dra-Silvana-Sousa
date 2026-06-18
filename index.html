@@ -1,0 +1,1634 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Dra. Ana Carolina Mendes — Advogada especialista em Direito de Família, Trabalhista, Previdenciário e Civil. Atendimento humanizado, presencial e online. OAB/SP 123.456.">
+<meta name="keywords" content="advogada, direito de família, direito trabalhista, direito previdenciário, direito civil, inventário, consultoria jurídica, advogada online">
+<meta property="og:title" content="Dra. Ana Carolina Mendes — Advocacia">
+<meta property="og:description" content="Soluções jurídicas com excelência, ética e comprometimento.">
+<meta property="og:type" content="website">
+<title>Dra. Ana Carolina Mendes | Advocacia</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --navy: #0D1B2E;
+    --navy-mid: #162540;
+    --navy-light: #1E3A5F;
+    --gold: #B8972A;
+    --gold-light: #D4AF4A;
+    --gold-pale: #F0E4B8;
+    --white: #FFFFFF;
+    --off-white: #F7F5F0;
+    --grey-light: #E8E4DC;
+    --grey-mid: #8A8680;
+    --text-dark: #1A1A1A;
+    --text-mid: #4A4A4A;
+    --font-display: 'Cormorant Garamond', serif;
+    --font-body: 'Inter', sans-serif;
+    --shadow-sm: 0 2px 12px rgba(13,27,46,0.08);
+    --shadow-md: 0 8px 32px rgba(13,27,46,0.12);
+    --shadow-lg: 0 20px 60px rgba(13,27,46,0.18);
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--font-body);
+    color: var(--text-dark);
+    background: var(--white);
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  img { max-width: 100%; display: block; }
+  a { text-decoration: none; color: inherit; }
+
+  /* ── UTILS ── */
+  .container { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+  .gold-line {
+    width: 48px; height: 2px;
+    background: var(--gold);
+    margin-bottom: 20px;
+  }
+  .section-eyebrow {
+    font-family: var(--font-body);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 8px;
+  }
+  .section-title {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    font-weight: 400;
+    line-height: 1.2;
+    color: var(--navy);
+  }
+  .section-title em { font-style: italic; color: var(--gold); }
+  .section-subtitle {
+    font-size: 1rem;
+    color: var(--text-mid);
+    max-width: 540px;
+    margin-top: 12px;
+    line-height: 1.7;
+  }
+  .btn-primary {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--gold);
+    color: var(--navy);
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 14px 28px;
+    border: none; border-radius: 2px;
+    cursor: pointer;
+    transition: var(--transition);
+  }
+  .btn-primary:hover { background: var(--gold-light); transform: translateY(-1px); box-shadow: var(--shadow-md); }
+  .btn-outline {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: transparent;
+    color: var(--white);
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 13px 28px;
+    border: 1px solid rgba(255,255,255,0.5);
+    border-radius: 2px;
+    cursor: pointer;
+    transition: var(--transition);
+  }
+  .btn-outline:hover { border-color: var(--gold); color: var(--gold); }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    padding: 20px 0;
+    transition: var(--transition);
+  }
+  nav.scrolled {
+    background: rgba(13,27,46,0.97);
+    backdrop-filter: blur(12px);
+    padding: 14px 0;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.3);
+  }
+  .nav-inner {
+    display: flex; align-items: center; justify-content: space-between;
+    max-width: 1160px; margin: 0 auto; padding: 0 24px;
+  }
+  .nav-logo {
+    font-family: var(--font-display);
+    font-size: 1.4rem;
+    font-weight: 500;
+    color: var(--white);
+    letter-spacing: 0.02em;
+  }
+  .nav-logo span { color: var(--gold); }
+  .nav-links {
+    display: flex; align-items: center; gap: 32px;
+    list-style: none;
+  }
+  .nav-links a {
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.8);
+    transition: var(--transition);
+  }
+  .nav-links a:hover { color: var(--gold); }
+  .nav-cta {
+    background: var(--gold);
+    color: var(--navy) !important;
+    padding: 9px 20px;
+    border-radius: 2px;
+  }
+  .nav-cta:hover { background: var(--gold-light) !important; color: var(--navy) !important; }
+
+  .nav-hamburger {
+    display: none;
+    flex-direction: column; gap: 5px;
+    cursor: pointer; padding: 4px;
+  }
+  .nav-hamburger span {
+    display: block; width: 24px; height: 1.5px;
+    background: var(--white);
+    transition: var(--transition);
+  }
+  .mobile-menu {
+    display: none;
+    position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+    background: var(--navy);
+    z-index: 99;
+    flex-direction: column; align-items: center; justify-content: center;
+    gap: 40px;
+  }
+  .mobile-menu.open { display: flex; }
+  .mobile-menu a {
+    font-family: var(--font-display);
+    font-size: 2rem; font-weight: 400;
+    color: var(--white);
+    transition: var(--transition);
+  }
+  .mobile-menu a:hover { color: var(--gold); }
+  .mobile-close {
+    position: absolute; top: 24px; right: 24px;
+    font-size: 28px; color: var(--white);
+    cursor: pointer; background: none; border: none;
+    font-family: var(--font-body);
+  }
+
+  /* ── HERO ── */
+  #hero {
+    min-height: 100vh;
+    background: var(--navy);
+    position: relative;
+    display: flex; align-items: center;
+    overflow: hidden;
+  }
+  .hero-bg-pattern {
+    position: absolute; inset: 0;
+    background-image:
+      repeating-linear-gradient(
+        90deg,
+        transparent,
+        transparent 59px,
+        rgba(184,151,42,0.04) 60px
+      ),
+      repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 59px,
+        rgba(184,151,42,0.04) 60px
+      );
+    pointer-events: none;
+  }
+  .hero-glow {
+    position: absolute;
+    width: 600px; height: 600px;
+    background: radial-gradient(circle, rgba(184,151,42,0.08) 0%, transparent 70%);
+    top: -100px; right: -100px;
+    pointer-events: none;
+  }
+  .hero-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 64px;
+    align-items: center;
+    width: 100%;
+    padding-top: 80px;
+  }
+  .hero-content { position: relative; z-index: 2; }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(184,151,42,0.12);
+    border: 1px solid rgba(184,151,42,0.3);
+    border-radius: 2px;
+    padding: 6px 16px;
+    margin-bottom: 28px;
+  }
+  .hero-badge span {
+    font-size: 11px; font-weight: 600;
+    letter-spacing: 0.15em; text-transform: uppercase;
+    color: var(--gold-light);
+  }
+  .hero-name {
+    font-family: var(--font-display);
+    font-size: clamp(2.8rem, 6vw, 4.2rem);
+    font-weight: 300;
+    color: var(--white);
+    line-height: 1.1;
+    margin-bottom: 6px;
+  }
+  .hero-name strong {
+    display: block;
+    font-weight: 600;
+    color: var(--white);
+  }
+  .hero-oab {
+    font-size: 12px; font-weight: 500;
+    letter-spacing: 0.1em; text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 28px;
+  }
+  .hero-divider {
+    width: 48px; height: 1px;
+    background: var(--gold);
+    margin-bottom: 24px;
+  }
+  .hero-tagline {
+    font-family: var(--font-display);
+    font-size: clamp(1.2rem, 2.5vw, 1.55rem);
+    font-weight: 300;
+    font-style: italic;
+    color: rgba(255,255,255,0.75);
+    line-height: 1.5;
+    margin-bottom: 40px;
+    max-width: 460px;
+  }
+  .hero-actions { display: flex; gap: 16px; flex-wrap: wrap; }
+
+  .hero-photo-wrap {
+    position: relative; z-index: 2;
+    display: flex; justify-content: center;
+  }
+  .hero-photo-frame {
+    position: relative;
+    width: 100%;
+    max-width: 440px;
+  }
+  .hero-photo-frame::before {
+    content: '';
+    position: absolute;
+    top: -16px; right: -16px;
+    bottom: 16px; left: 16px;
+    border: 1px solid rgba(184,151,42,0.3);
+    border-radius: 2px;
+    pointer-events: none;
+    z-index: -1;
+  }
+  .hero-photo {
+    width: 100%;
+    aspect-ratio: 3/4;
+    object-fit: cover;
+    border-radius: 2px;
+    display: block;
+    background: var(--navy-light);
+    position: relative;
+  }
+  /* Placeholder silhouette when no real photo */
+  .hero-photo-placeholder {
+    width: 100%;
+    aspect-ratio: 3/4;
+    border-radius: 2px;
+    background: linear-gradient(160deg, var(--navy-mid) 0%, var(--navy-light) 100%);
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: flex-end;
+    overflow: hidden;
+    position: relative;
+  }
+  .hero-photo-placeholder svg {
+    position: absolute;
+    bottom: 0;
+    width: 78%;
+    opacity: 0.35;
+  }
+  .hero-photo-placeholder .photo-label {
+    position: relative; z-index: 2;
+    font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase;
+    color: rgba(255,255,255,0.4);
+    padding: 20px;
+    text-align: center;
+  }
+
+  .hero-stats {
+    display: flex; gap: 0;
+    margin-top: 40px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 32px;
+  }
+  .hero-stat {
+    flex: 1;
+    padding-right: 24px;
+    border-right: 1px solid rgba(255,255,255,0.1);
+  }
+  .hero-stat:last-child { border-right: none; padding-right: 0; padding-left: 24px; }
+  .hero-stat:not(:first-child):not(:last-child) { padding: 0 24px; }
+  .stat-number {
+    font-family: var(--font-display);
+    font-size: 2.2rem; font-weight: 500;
+    color: var(--gold);
+    line-height: 1;
+  }
+  .stat-label {
+    font-size: 11px; font-weight: 500;
+    letter-spacing: 0.08em; text-transform: uppercase;
+    color: rgba(255,255,255,0.5);
+    margin-top: 4px;
+  }
+
+  /* ── SOBRE ── */
+  #sobre {
+    padding: 100px 0;
+    background: var(--off-white);
+  }
+  .sobre-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+  }
+  .sobre-img-wrap { position: relative; }
+  .sobre-img-frame {
+    position: relative;
+    border-radius: 2px;
+    overflow: hidden;
+  }
+  .sobre-img-frame::after {
+    content: '';
+    position: absolute;
+    bottom: -20px; left: -20px;
+    width: 60%;
+    height: 60%;
+    border: 2px solid var(--gold);
+    border-radius: 2px;
+    z-index: -1;
+  }
+  .sobre-placeholder {
+    aspect-ratio: 4/5;
+    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+    border-radius: 2px;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    gap: 12px;
+  }
+  .sobre-placeholder svg { opacity: 0.25; }
+  .sobre-placeholder p {
+    font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase;
+    color: rgba(255,255,255,0.3);
+  }
+ 
+  .sobre-content .section-title { margin-bottom: 24px; }
+  .sobre-text {
+    font-size: 1rem;
+    color: var(--text-mid);
+    line-height: 1.8;
+    margin-bottom: 16px;
+  }
+  .sobre-values {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-top: 32px;
+  }
+  .sobre-value {
+    display: flex; align-items: flex-start; gap: 12px;
+    padding: 16px;
+    background: var(--white);
+    border-radius: 2px;
+    border-left: 2px solid var(--gold);
+  }
+  .sobre-value-icon {
+    width: 36px; height: 36px;
+    background: rgba(184,151,42,0.1);
+    border-radius: 2px;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+    color: var(--gold);
+  }
+  .sobre-value h4 {
+    font-size: 13px; font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 2px;
+  }
+  .sobre-value p {
+    font-size: 12px;
+    color: var(--grey-mid);
+    line-height: 1.5;
+  }
+
+  /* ── ÁREAS ── */
+  #areas {
+    padding: 100px 0;
+    background: var(--white);
+  }
+  .areas-header { text-align: center; margin-bottom: 56px; }
+  .areas-header .gold-line { margin: 0 auto 20px; }
+  .areas-header .section-subtitle { margin: 12px auto 0; text-align: center; }
+  .areas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 24px;
+  }
+  .area-card {
+    border: 1px solid var(--grey-light);
+    border-radius: 2px;
+    padding: 36px 32px;
+    transition: var(--transition);
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    background: var(--white);
+  }
+  .area-card::before {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 2px;
+    background: var(--gold);
+    transform: scaleX(0);
+    transition: var(--transition);
+    transform-origin: left;
+  }
+  .area-card:hover { box-shadow: var(--shadow-md); transform: translateY(-4px); border-color: rgba(184,151,42,0.3); }
+  .area-card:hover::before { transform: scaleX(1); }
+  .area-icon {
+    width: 52px; height: 52px;
+    background: rgba(13,27,46,0.05);
+    border-radius: 2px;
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 20px;
+    color: var(--navy);
+    transition: var(--transition);
+  }
+  .area-card:hover .area-icon { background: var(--navy); color: var(--gold); }
+  .area-card h3 {
+    font-family: var(--font-display);
+    font-size: 1.3rem; font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 12px;
+  }
+  .area-card p {
+    font-size: 13.5px;
+    color: var(--text-mid);
+    line-height: 1.7;
+    margin-bottom: 24px;
+  }
+  .area-link {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 12px; font-weight: 600;
+    letter-spacing: 0.1em; text-transform: uppercase;
+    color: var(--gold);
+    transition: var(--transition);
+  }
+  .area-link:hover { gap: 10px; }
+  .area-link svg { transition: var(--transition); }
+
+  /* ── DIFERENCIAIS ── */
+  #diferenciais {
+    padding: 100px 0;
+    background: var(--navy);
+  }
+  .diferenciais-header { text-align: center; margin-bottom: 56px; }
+  .diferenciais-header .gold-line { margin: 0 auto 20px; }
+  .diferenciais-header .section-title { color: var(--white); }
+  .diferenciais-header .section-subtitle { color: rgba(255,255,255,0.55); margin: 12px auto 0; text-align: center; }
+  .diferenciais-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.06);
+  }
+  .diferencial-item {
+    padding: 40px 36px;
+    background: var(--navy);
+    transition: var(--transition);
+    text-align: center;
+  }
+  .diferencial-item:hover { background: var(--navy-mid); }
+  .diferencial-icon {
+    width: 60px; height: 60px;
+    border: 1px solid rgba(184,151,42,0.3);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    margin: 0 auto 20px;
+    color: var(--gold);
+    transition: var(--transition);
+  }
+  .diferencial-item:hover .diferencial-icon {
+    background: var(--gold);
+    color: var(--navy);
+    border-color: var(--gold);
+  }
+  .diferencial-item h3 {
+    font-family: var(--font-display);
+    font-size: 1.2rem; font-weight: 500;
+    color: var(--white);
+    margin-bottom: 10px;
+  }
+  .diferencial-item p {
+    font-size: 13px;
+    color: rgba(255,255,255,0.5);
+    line-height: 1.7;
+  }
+
+  /* ── COMO FUNCIONA ── */
+  #como-funciona {
+    padding: 100px 0;
+    background: var(--off-white);
+  }
+  .como-header { text-align: center; margin-bottom: 64px; }
+  .como-header .gold-line { margin: 0 auto 20px; }
+  .como-header .section-subtitle { margin: 12px auto 0; text-align: center; }
+  .etapas {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    position: relative;
+  }
+  .etapas::before {
+    content: '';
+    position: absolute;
+    top: 32px; left: 12.5%; right: 12.5%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  }
+  .etapa {
+    text-align: center;
+    padding: 0 16px;
+    position: relative;
+  }
+  .etapa-num-wrap {
+    width: 64px; height: 64px;
+    border: 1px solid var(--gold);
+    background: var(--white);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    margin: 0 auto 28px;
+    position: relative;
+  }
+  .etapa-num {
+    font-family: var(--font-display);
+    font-size: 1.6rem; font-weight: 500;
+    color: var(--gold);
+    line-height: 1;
+  }
+  .etapa-icon {
+    position: absolute;
+    bottom: -4px; right: -4px;
+    width: 24px; height: 24px;
+    background: var(--navy);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    color: var(--gold);
+  }
+  .etapa h3 {
+    font-family: var(--font-display);
+    font-size: 1.15rem; font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 10px;
+  }
+  .etapa p {
+    font-size: 13px;
+    color: var(--text-mid);
+    line-height: 1.7;
+  }
+
+  /* ── DEPOIMENTOS ── */
+  #depoimentos {
+    padding: 100px 0;
+    background: var(--white);
+  }
+  .depo-header { text-align: center; margin-bottom: 56px; }
+  .depo-header .gold-line { margin: 0 auto 20px; }
+  .depo-header .section-subtitle { margin: 12px auto 0; text-align: center; }
+  .depo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+  }
+  .depo-card {
+    padding: 36px 32px;
+    border: 1px solid var(--grey-light);
+    border-radius: 2px;
+    position: relative;
+    transition: var(--transition);
+    background: var(--white);
+  }
+  .depo-card:hover { box-shadow: var(--shadow-md); border-color: rgba(184,151,42,0.25); }
+  .depo-quote {
+    font-family: var(--font-display);
+    font-size: 4rem; font-weight: 300;
+    color: var(--gold);
+    line-height: 0.5;
+    margin-bottom: 16px;
+    opacity: 0.5;
+  }
+  .depo-stars {
+    display: flex; gap: 4px;
+    margin-bottom: 20px;
+    color: var(--gold);
+  }
+  .depo-text {
+    font-family: var(--font-display);
+    font-size: 1.05rem; font-style: italic;
+    color: var(--text-mid);
+    line-height: 1.7;
+    margin-bottom: 24px;
+  }
+  .depo-author { display: flex; align-items: center; gap: 12px; }
+  .depo-avatar {
+    width: 44px; height: 44px;
+    background: var(--navy);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: var(--font-display);
+    font-size: 1.1rem; font-weight: 500;
+    color: var(--gold);
+    flex-shrink: 0;
+  }
+  .depo-author-name {
+    font-size: 14px; font-weight: 600;
+    color: var(--navy);
+  }
+  .depo-author-role {
+    font-size: 12px;
+    color: var(--grey-mid);
+  }
+
+  /* ── FAQ ── */
+  #faq {
+    padding: 100px 0;
+    background: var(--off-white);
+  }
+  .faq-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 80px;
+    align-items: start;
+  }
+  .faq-list { display: flex; flex-direction: column; gap: 2px; }
+  .faq-item {
+    background: var(--white);
+    border: 1px solid var(--grey-light);
+    border-radius: 2px;
+    overflow: hidden;
+  }
+  .faq-question {
+    width: 100%;
+    background: none; border: none;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 22px 24px;
+    font-family: var(--font-body);
+    font-size: 15px; font-weight: 500;
+    color: var(--navy);
+    cursor: pointer;
+    text-align: left;
+    gap: 16px;
+    transition: var(--transition);
+  }
+  .faq-question:hover { background: rgba(13,27,46,0.02); }
+  .faq-question.active { background: var(--navy); color: var(--white); }
+  .faq-icon { flex-shrink: 0; transition: var(--transition); color: var(--gold); }
+  .faq-question.active .faq-icon { transform: rotate(45deg); }
+  .faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .faq-answer.open { max-height: 300px; }
+  .faq-answer-inner {
+    padding: 0 24px 22px;
+    font-size: 14px;
+    color: var(--text-mid);
+    line-height: 1.8;
+  }
+
+  /* ── CONTATO ── */
+  #contato {
+    padding: 100px 0;
+    background: var(--navy);
+    position: relative; overflow: hidden;
+  }
+  #contato::before {
+    content: '';
+    position: absolute;
+    bottom: -200px; right: -200px;
+    width: 600px; height: 600px;
+    background: radial-gradient(circle, rgba(184,151,42,0.06) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .contato-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: start;
+  }
+  
+  .contato-info .section-title { color: var(--white); margin-bottom: 20px; }
+  .contato-info .section-subtitle { color: rgba(255,255,255,0.6); }
+  .contato-channels {
+    display: flex; flex-direction: column; gap: 20px;
+    margin-top: 40px;
+  }
+  .contato-channel {
+    display: flex; align-items: center; gap: 16px;
+  }
+  .channel-icon {
+    width: 48px; height: 48px;
+    border: 1px solid rgba(184,151,42,0.3);
+    border-radius: 2px;
+    display: flex; align-items: center; justify-content: center;
+    color: var(--gold);
+    flex-shrink: 0;
+    transition: var(--transition);
+  }
+  .contato-channel:hover .channel-icon { background: var(--gold); color: var(--navy); }
+  .channel-label {
+    font-size: 11px; font-weight: 600;
+    letter-spacing: 0.12em; text-transform: uppercase;
+    color: rgba(255,255,255,0.4);
+    margin-bottom: 2px;
+  }
+  .channel-value {
+    font-size: 15px; font-weight: 500;
+    color: var(--white);
+    transition: var(--transition);
+  }
+  .contato-channel:hover .channel-value { color: var(--gold); }
+
+  .contato-form {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 2px;
+    padding: 40px;
+  }
+  .form-group { margin-bottom: 20px; }
+  .form-group label {
+    display: block;
+    font-size: 11px; font-weight: 600;
+    letter-spacing: 0.1em; text-transform: uppercase;
+    color: rgba(255,255,255,0.5);
+    margin-bottom: 8px;
+  }
+  .form-group input,
+  .form-group textarea {
+    width: 100%;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 2px;
+    padding: 13px 16px;
+    font-family: var(--font-body);
+    font-size: 14px;
+    color: var(--white);
+    outline: none;
+    transition: var(--transition);
+    resize: none;
+  }
+  .form-group input::placeholder,
+  .form-group textarea::placeholder { color: rgba(255,255,255,0.25); }
+  .form-group input:focus,
+  .form-group textarea:focus { border-color: var(--gold); background: rgba(255,255,255,0.08); }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .form-submit { width: 100%; justify-content: center; margin-top: 8px; }
+  .form-note {
+    font-size: 11px; color: rgba(255,255,255,0.3);
+    text-align: center; margin-top: 12px; line-height: 1.6;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: #080F1A;
+    padding: 40px 0 20px;
+    border-top: 1px solid rgba(255,255,255,0.06);
+  }
+  .footer-inner {
+    display: flex; align-items: center; justify-content: space-between;
+    flex-wrap: wrap; gap: 24px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+    margin-bottom: 20px;
+  }
+  .footer-logo {
+    font-family: var(--font-display);
+    font-size: 1.3rem; font-weight: 400;
+    color: rgba(255,255,255,0.8);
+  }
+  .footer-logo span { color: var(--gold); }
+  .footer-oab {
+    font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase;
+    color: rgba(255,255,255,0.3);
+    margin-top: 4px;
+  }
+  .footer-socials { display: flex; gap: 12px; }
+  .footer-social {
+    width: 40px; height: 40px;
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 2px;
+    display: flex; align-items: center; justify-content: center;
+    color: rgba(255,255,255,0.4);
+    transition: var(--transition);
+  }
+  .footer-social:hover { border-color: var(--gold); color: var(--gold); }
+  .footer-links { display: flex; gap: 24px; flex-wrap: wrap; }
+  .footer-links a {
+    font-size: 12px; color: rgba(255,255,255,0.3);
+    transition: var(--transition);
+    letter-spacing: 0.05em;
+  }
+  .footer-links a:hover { color: var(--gold); }
+  .footer-copy {
+    font-size: 11px; color: rgba(255,255,255,0.2);
+    text-align: center;
+    letter-spacing: 0.06em;
+  }
+  .footer-bottom {
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 12px;
+  }
+
+  /* ── WHATSAPP FLOAT ── */
+  .whatsapp-float {
+    position: fixed;
+    bottom: 28px; right: 28px;
+    z-index: 200;
+    width: 56px; height: 56px;
+    background: #25D366;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+    transition: var(--transition);
+    cursor: pointer;
+    text-decoration: none;
+  }
+  .whatsapp-float:hover { transform: scale(1.1) translateY(-2px); box-shadow: 0 8px 28px rgba(37,211,102,0.5); }
+  .whatsapp-float::before {
+    content: 'Fale conosco';
+    position: absolute;
+    right: 68px;
+    background: var(--navy);
+    color: var(--white);
+    font-size: 12px; font-weight: 500;
+    padding: 8px 14px;
+    border-radius: 4px;
+    white-space: nowrap;
+    opacity: 0;
+    transition: var(--transition);
+    pointer-events: none;
+  }
+  .whatsapp-float:hover::before { opacity: 1; }
+
+  /* ── SCROLL REVEAL ── */
+  .reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.7s cubic-bezier(0.4, 0, 0.2, 1),
+                transform 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .reveal.visible { opacity: 1; transform: none; }
+  .reveal-delay-1 { transition-delay: 0.1s; }
+  .reveal-delay-2 { transition-delay: 0.2s; }
+  .reveal-delay-3 { transition-delay: 0.3s; }
+  .reveal-delay-4 { transition-delay: 0.4s; }
+
+  /* ── FORM SUCCESS ── */
+  .form-success {
+    display: none;
+    text-align: center;
+    padding: 40px 20px;
+  }
+  .form-success svg { color: var(--gold); margin-bottom: 16px; }
+  .form-success h3 {
+    font-family: var(--font-display);
+    font-size: 1.6rem; font-weight: 400;
+    color: var(--white);
+    margin-bottom: 8px;
+  }
+  .form-success p { font-size: 14px; color: rgba(255,255,255,0.55); }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 1024px) {
+    .hero-inner { gap: 40px; }
+    .sobre-grid { gap: 48px; }
+    .diferenciais-grid { grid-template-columns: repeat(2, 1fr); }
+    .etapas { grid-template-columns: repeat(2, 1fr); gap: 40px; }
+    .etapas::before { display: none; }
+    .depo-grid { grid-template-columns: 1fr 1fr; }
+    .contato-grid { gap: 48px; }
+    .faq-grid { grid-template-columns: 1fr; gap: 48px; }
+  }
+
+  @media (max-width: 768px) {
+    .nav-links { display: none; }
+    .nav-hamburger { display: flex; }
+    .hero-inner {
+      grid-template-columns: 1fr;
+      text-align: center;
+      padding-top: 100px;
+      padding-bottom: 60px;
+    }
+    .hero-photo-wrap { order: -1; }
+    .hero-photo-frame { max-width: 280px; margin: 0 auto; }
+    .hero-divider { margin: 0 auto 24px; }
+    .hero-actions { justify-content: center; }
+    .hero-stats { justify-content: center; gap: 24px; }
+    .hero-stat { padding: 0 16px !important; }
+    .sobre-grid { grid-template-columns: 1fr; }
+    .sobre-values { grid-template-columns: 1fr; }
+    .areas-grid { grid-template-columns: 1fr; }
+    .diferenciais-grid { grid-template-columns: 1fr; }
+    .etapas { grid-template-columns: 1fr; }
+    .depo-grid { grid-template-columns: 1fr; }
+    .contato-grid { grid-template-columns: 1fr; }
+    .contato-form { padding: 28px 20px; }
+    .form-row { grid-template-columns: 1fr; }
+    .footer-inner { flex-direction: column; align-items: flex-start; }
+    .footer-bottom { flex-direction: column; text-align: center; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .reveal { opacity: 1; transform: none; transition: none; }
+    * { animation: none !important; transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="main-nav">
+  <div class="nav-inner">
+    <div class="nav-logo">Dra. Ana Carolina <span>Mendes</span></div>
+    <ul class="nav-links">
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#areas">Áreas de Atuação</a></li>
+      <li><a href="#diferenciais">Diferenciais</a></li>
+      <li><a href="#depoimentos">Depoimentos</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contato" class="nav-cta">Contato</a></li>
+    </ul>
+    <div class="nav-hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobile-menu">
+  <button class="mobile-close" onclick="toggleMenu()">✕</button>
+  <a href="#sobre" onclick="toggleMenu()">Sobre</a>
+  <a href="#areas" onclick="toggleMenu()">Áreas de Atuação</a>
+  <a href="#diferenciais" onclick="toggleMenu()">Diferenciais</a>
+  <a href="#depoimentos" onclick="toggleMenu()">Depoimentos</a>
+  <a href="#faq" onclick="toggleMenu()">FAQ</a>
+  <a href="#contato" onclick="toggleMenu()">Contato</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg-pattern"></div>
+  <div class="hero-glow"></div>
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-content reveal">
+        <div class="hero-badge">
+          <svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <span>Advocacia de Excelência</span>
+        </div>
+        <div class="hero-name">
+          Dra. Ana Carolina<strong>Mendes</strong>
+        </div>
+        <div class="hero-oab">OAB/SP 123.456</div>
+        <div class="hero-divider"></div>
+        <p class="hero-tagline">Soluções jurídicas com excelência, ética e comprometimento.</p>
+        <div class="hero-actions">
+          <a href="#contato" class="btn-primary">
+            <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            Agendar Atendimento
+          </a>
+          <a href="https://wa.me/5511999999999?text=Olá, gostaria de agendar uma consulta jurídica." target="_blank" class="btn-outline">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Falar no WhatsApp
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="stat-number">10+</div>
+            <div class="stat-label">Anos de Experiência</div>
+          </div>
+          <div class="hero-stat">
+            <div class="stat-number">500+</div>
+            <div class="stat-label">Clientes Atendidos</div>
+          </div>
+          <div class="hero-stat">
+            <div class="stat-number">7</div>
+            <div class="stat-label">Áreas de Atuação</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-photo-wrap reveal reveal-delay-2">
+        <div class="hero-photo-frame">
+          <div class="hero-photo-placeholder">
+            <svg viewBox="0 0 200 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <ellipse cx="100" cy="80" rx="50" ry="55" fill="rgba(255,255,255,0.6)"/>
+              <path d="M10 280 C10 200 40 170 100 165 C160 170 190 200 190 280Z" fill="rgba(255,255,255,0.6)"/>
+            </svg>
+            <p class="photo-label">Foto profissional da advogada</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section id="sobre">
+  <div class="container">
+    <div class="sobre-grid">
+      <div class="sobre-img-wrap reveal">
+        <div class="sobre-img-frame">
+          <div class="sobre-placeholder">
+            <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.8)" stroke-width="1">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>
+            </svg>
+            <p>Foto do escritório</p>
+          </div>
+        </div>
+      </div>
+      <div class="sobre-content reveal reveal-delay-2">
+        <div class="section-eyebrow">Sobre a Advogada</div>
+        <div class="gold-line"></div>
+        <h2 class="section-title">Comprometimento com <em>cada caso</em></h2>
+        <p class="sobre-text">
+          Formada pela Faculdade de Direito da Universidade de São Paulo, com mais de dez anos de atuação na advocacia, Dra. Ana Carolina Mendes construiu sua trajetória alicerçada na defesa intransigente dos direitos de seus clientes, na ética profissional e no compromisso com resultados.
+        </p>
+        <p class="sobre-text">
+          Acredito que cada pessoa que busca orientação jurídica carrega consigo uma história única e merece atenção individualizada. Meu trabalho vai além da técnica: é sobre ouvir, compreender e encontrar o melhor caminho para cada situação, sempre com transparência e responsabilidade.
+        </p>
+        <p class="sobre-text">
+          Atendo de forma presencial no escritório ou de maneira remota, garantindo acessibilidade e conforto ao cliente em qualquer lugar do Brasil.
+        </p>
+        <div class="sobre-values">
+          <div class="sobre-value">
+            <div class="sobre-value-icon">
+              <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            </div>
+            <div>
+              <h4>Ética e Sigilo</h4>
+              <p>Relação de total confiança e discrição</p>
+            </div>
+          </div>
+          <div class="sobre-value">
+            <div class="sobre-value-icon">
+              <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <div>
+              <h4>Agilidade</h4>
+              <p>Resposta rápida e acompanhamento contínuo</p>
+            </div>
+          </div>
+          <div class="sobre-value">
+            <div class="sobre-value-icon">
+              <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div>
+              <h4>Atendimento Humano</h4>
+              <p>Escuta ativa e orientação personalizada</p>
+            </div>
+          </div>
+          <div class="sobre-value">
+            <div class="sobre-value-icon">
+              <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <div>
+              <h4>Estratégia Sólida</h4>
+              <p>Análise criteriosa de cada caso</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ÁREAS -->
+<section id="areas">
+  <div class="container">
+    <div class="areas-header reveal">
+      <div class="section-eyebrow">Especialidades</div>
+      <div class="gold-line"></div>
+      <h2 class="section-title">Áreas de <em>Atuação</em></h2>
+      <p class="section-subtitle">Assessoria jurídica especializada nas principais demandas do direito privado, com foco na defesa dos seus direitos e na busca pela melhor solução para o seu caso.</p>
+    </div>
+    <div class="areas-grid">
+
+      <div class="area-card reveal">
+        <div class="area-icon">
+          <svg width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </div>
+        <h3>Direito de Família</h3>
+        <p>Divórcio, guarda de filhos, alimentos, reconhecimento de paternidade, dissolução de união estável e demais questões familiares com sensibilidade e dedicação.</p>
+        <a href="#contato" class="area-link">Saiba Mais <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7l7 7-7 7"/></svg></a>
+      </div>
+
+      <div class="area-card reveal reveal-delay-1">
+        <div class="area-icon">
+          <svg width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        </div>
+        <h3>Direito do Consumidor</h3>
+        <p>Defesa em cobranças indevidas, negativações ilegais, produtos defeituosos, rescisão de contratos abusivos e ação de danos morais e materiais.</p>
+        <a href="#contato" class="area-link">Saiba Mais <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7l7 7-7 7"/></svg></a>
+      </div>
+
+      <div class="area-card reveal reveal-delay-2">
+        <div class="area-icon">
+          <svg width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
+        </div>
+        <h3>Direito Trabalhista</h3>
+        <p>Rescisão indireta, verbas rescisórias, horas extras, assédio moral, reintegração ao emprego e demais direitos previstos na CLT e legislação complementar.</p>
+        <a href="#contato" class="area-link">Saiba Mais <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7l7 7-7 7"/></svg></a>
+      </div>
+
+      <div class="area-card reveal">
+        <div class="area-icon">
+          <svg width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h3>Direito Previdenciário</h3>
+        <p>Aposentadoria por idade, tempo de contribuição, invalidez, BPC/LOAS, pensão por morte, revisão de benefícios e demandas junto ao INSS e na esfera judicial.</p>
+        <a href="#contato" class="area-link">Saiba Mais <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7l7 7-7 7"/></svg></a>
+      </div>
+
+      <div class="area-card reveal reveal-delay-1">
+        <div class="area-icon">
+          <svg width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+        </div>
+        <h3>Direito Civil</h3>
+        <p>Contratos, responsabilidade civil, danos morais, direito de vizinhança, questões imobiliárias, posse e propriedade e cumprimento de obrigações.</p>
+        <a href="#contato" class="area-link">Saiba Mais <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7l7 7-7 7"/></svg></a>
+      </div>
+
+      <div class="area-card reveal reveal-delay-2">
+        <div class="area-icon">
+          <svg width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+        </div>
+        <h3>Inventários e Sucessões</h3>
+        <p>Abertura e condução de inventário judicial e extrajudicial, partilha de bens, testamento, sobrepartilha e planejamento sucessório para preservação do patrimônio familiar.</p>
+        <a href="#contato" class="area-link">Saiba Mais <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7l7 7-7 7"/></svg></a>
+      </div>
+
+      <div class="area-card reveal" style="grid-column: 1 / -1; max-width: 360px; margin: 0 auto;">
+        <div class="area-icon">
+          <svg width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4m0-4h.01"/></svg>
+        </div>
+        <h3>Consultoria Jurídica</h3>
+        <p>Orientação preventiva para pessoas físicas e jurídicas, análise de contratos, pareceres jurídicos e acompanhamento estratégico para evitar conflitos e riscos legais.</p>
+        <a href="#contato" class="area-link">Saiba Mais <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7l7 7-7 7"/></svg></a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- DIFERENCIAIS -->
+<section id="diferenciais">
+  <div class="container">
+    <div class="diferenciais-header reveal">
+      <div class="section-eyebrow">Por que nos escolher</div>
+      <div class="gold-line"></div>
+      <h2 class="section-title">Nossos <em>Diferenciais</em></h2>
+      <p class="section-subtitle">Mais do que representação jurídica: um compromisso real com o seu bem-estar e a defesa dos seus direitos.</p>
+    </div>
+    <div class="diferenciais-grid">
+      <div class="diferencial-item reveal">
+        <div class="diferencial-icon">
+          <svg width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+        </div>
+        <h3>Atendimento Humanizado</h3>
+        <p>Cada cliente é tratado com escuta ativa, empatia e respeito, independentemente da complexidade do caso.</p>
+      </div>
+      <div class="diferencial-item reveal reveal-delay-1">
+        <div class="diferencial-icon">
+          <svg width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+        </div>
+        <h3>Transparência Total</h3>
+        <p>Clareza em todas as etapas do processo, sem surpresas. Você saberá sempre onde seu caso está.</p>
+      </div>
+      <div class="diferencial-item reveal reveal-delay-2">
+        <div class="diferencial-icon">
+          <svg width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+        </div>
+        <h3>Online e Presencial</h3>
+        <p>Atendimento remoto por videoconferência ou presencialmente no escritório, conforme sua preferência.</p>
+      </div>
+      <div class="diferencial-item reveal">
+        <div class="diferencial-icon">
+          <svg width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <h3>Estratégias Personalizadas</h3>
+        <p>Cada caso recebe uma abordagem jurídica única, elaborada especificamente para as suas circunstâncias.</p>
+      </div>
+      <div class="diferencial-item reveal reveal-delay-1">
+        <div class="diferencial-icon">
+          <svg width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+        </div>
+        <h3>Agilidade e Comprometimento</h3>
+        <p>Prazos cumpridos, respostas rápidas e total dedicação para avançar com seu processo sem demoras.</p>
+      </div>
+      <div class="diferencial-item reveal reveal-delay-2">
+        <div class="diferencial-icon">
+          <svg width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8a19.79 19.79 0 01-3.07-8.63A2 2 0 012 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92v2z"/></svg>
+        </div>
+        <h3>Acompanhamento Próximo</h3>
+        <p>Canal de comunicação direto para esclarecer dúvidas e receber atualizações sobre o andamento do caso.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section id="como-funciona">
+  <div class="container">
+    <div class="como-header reveal">
+      <div class="section-eyebrow">Processo</div>
+      <div class="gold-line"></div>
+      <h2 class="section-title">Como funciona o <em>Atendimento</em></h2>
+      <p class="section-subtitle">Um processo simples, transparente e centrado nas suas necessidades — do primeiro contato ao acompanhamento final.</p>
+    </div>
+    <div class="etapas">
+      <div class="etapa reveal">
+        <div class="etapa-num-wrap">
+          <span class="etapa-num">1</span>
+          <div class="etapa-icon">
+            <svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8a19.79 19.79 0 01-3.07-8.63A2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91"/></svg>
+          </div>
+        </div>
+        <h3>Primeiro Contato</h3>
+        <p>Entre em contato pelo formulário, WhatsApp ou telefone. Apresente brevemente sua situação para agendarmos uma consulta inicial.</p>
+      </div>
+      <div class="etapa reveal reveal-delay-1">
+        <div class="etapa-num-wrap">
+          <span class="etapa-num">2</span>
+          <div class="etapa-icon">
+            <svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </div>
+        </div>
+        <h3>Análise do Caso</h3>
+        <p>Na consulta, analisamos todos os detalhes da sua situação com atenção, documentos e histórico para compreender o melhor caminho.</p>
+      </div>
+      <div class="etapa reveal reveal-delay-2">
+        <div class="etapa-num-wrap">
+          <span class="etapa-num">3</span>
+          <div class="etapa-icon">
+            <svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+        </div>
+        <h3>Estratégia Jurídica</h3>
+        <p>Elaboramos um plano de ação personalizado, apresentando as opções disponíveis, prazos estimados e próximos passos com clareza.</p>
+      </div>
+      <div class="etapa reveal reveal-delay-3">
+        <div class="etapa-num-wrap">
+          <span class="etapa-num">4</span>
+          <div class="etapa-icon">
+            <svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+        </div>
+        <h3>Acompanhamento do Processo</h3>
+        <p>Você é informado de cada movimentação processual. Estamos disponíveis para esclarecer dúvidas e orientar até a resolução final.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section id="depoimentos">
+  <div class="container">
+    <div class="depo-header reveal">
+      <div class="section-eyebrow">Depoimentos</div>
+      <div class="gold-line"></div>
+      <h2 class="section-title">O que dizem nossos <em>Clientes</em></h2>
+      <p class="section-subtitle">A confiança e a satisfação de quem já foi atendido são o maior reflexo do nosso trabalho.</p>
+    </div>
+    <div class="depo-grid">
+      <div class="depo-card reveal">
+        <div class="depo-quote">"</div>
+        <div class="depo-stars">
+          ★★★★★
+        </div>
+        <p class="depo-text">A Dra. Ana Carolina foi fundamental no processo de divórcio da minha família. Extremamente atenciosa, explicou cada etapa com paciência e garantiu que eu e meus filhos tivéssemos nossos direitos respeitados.</p>
+        <div class="depo-author">
+          <div class="depo-avatar">M</div>
+          <div>
+            <div class="depo-author-name">Mariana S.</div>
+            <div class="depo-author-role">Direito de Família</div>
+          </div>
+        </div>
+      </div>
+      <div class="depo-card reveal reveal-delay-1">
+        <div class="depo-quote">"</div>
+        <div class="depo-stars">★★★★★</div>
+        <p class="depo-text">Depois de anos contribuindo para o INSS e ter meu benefício negado, a Dra. Ana Carolina conseguiu reverter a situação. Profissional competente, ética e que realmente se importa com o cliente.</p>
+        <div class="depo-author">
+          <div class="depo-avatar">J</div>
+          <div>
+            <div class="depo-author-name">José R.</div>
+            <div class="depo-author-role">Direito Previdenciário</div>
+          </div>
+        </div>
+      </div>
+      <div class="depo-card reveal reveal-delay-2">
+        <div class="depo-quote">"</div>
+        <div class="depo-stars">★★★★★</div>
+        <p class="depo-text">Fui dispensado sem receber todas as verbas rescisórias. Com a orientação da Dra. Ana Carolina, consegui resolver a questão de forma rápida e eficiente. Recomendo sem hesitar!</p>
+        <div class="depo-author">
+          <div class="depo-avatar">C</div>
+          <div>
+            <div class="depo-author-name">Carlos A.</div>
+            <div class="depo-author-role">Direito Trabalhista</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <div class="faq-grid">
+      <div class="reveal">
+        <div class="section-eyebrow">Dúvidas Frequentes</div>
+        <div class="gold-line"></div>
+        <h2 class="section-title">Perguntas <em>Frequentes</em></h2>
+        <p class="section-subtitle" style="margin-top: 16px;">Não encontrou o que procurava? Entre em contato — respondemos com atenção.</p>
+        <a href="#contato" class="btn-primary" style="margin-top: 32px;">Fazer uma Pergunta</a>
+      </div>
+      <div class="faq-list reveal reveal-delay-2">
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            Como funciona a consulta inicial?
+            <span class="faq-icon"><svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">A consulta inicial é o momento de apresentar sua situação e obter uma orientação jurídica personalizada. Realizada de forma presencial ou por videoconferência, ela tem duração média de 60 minutos e possui valor a ser informado no agendamento.</div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            Posso ser atendido de forma online?
+            <span class="faq-icon"><svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">Sim! O atendimento online é realizado por videoconferência com a mesma qualidade e atenção do presencial. Basta ter acesso à internet. Isso permite que clientes de qualquer cidade ou estado possam ser atendidos.</div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            Quais documentos devo levar ou enviar?
+            <span class="faq-icon"><svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">Os documentos variam conforme a área e o caso. De modo geral, recomenda-se trazer RG, CPF, comprovante de residência e qualquer documento relacionado ao seu problema jurídico (contratos, notificações, documentos processuais, etc.). Orientaremos com precisão no agendamento.</div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            Quanto tempo dura um processo?
+            <span class="faq-icon"><svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">O prazo varia significativamente de acordo com a natureza do caso, a comarca, a via escolhida (judicial ou extrajudicial) e outros fatores. Após a análise do seu caso, oferecemos uma estimativa realista, sem criar expectativas infundadas.</div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            Como acompanho o andamento do meu caso?
+            <span class="faq-icon"><svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">Mantemos contato direto via WhatsApp e e-mail para informar cada movimentação relevante do processo. Além disso, você tem acesso ao número do processo para consulta nos sistemas dos tribunais. Transparência é um dos nossos pilares.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato">
+  <div class="container">
+    <div class="contato-grid">
+      <div class="contato-info reveal">
+        <div class="section-eyebrow">Entre em Contato</div>
+        <div class="gold-line"></div>
+        <h2 class="section-title">Vamos conversar <em>sobre o seu caso</em></h2>
+        <p class="section-subtitle">O primeiro passo para resolver sua questão jurídica começa com uma conversa. Entre em contato e agende sua consulta.</p>
+        <div class="contato-channels">
+          <a href="https://wa.me/5511999999999" target="_blank" class="contato-channel">
+            <div class="channel-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </div>
+            <div>
+              <div class="channel-label">WhatsApp</div>
+              <div class="channel-value">(11) 99999-9999</div>
+            </div>
+          </a>
+          <a href="mailto:contato@anacmendes.adv.br" class="contato-channel">
+            <div class="channel-icon">
+              <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <div class="channel-label">E-mail</div>
+              <div class="channel-value">contato@anacmendes.adv.br</div>
+            </div>
+          </a>
+          <a href="https://instagram.com/dra.anacmendes" target="_blank" class="contato-channel">
+            <div class="channel-icon">
+              <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </div>
+            <div>
+              <div class="channel-label">Instagram</div>
+              <div class="channel-value">@dra.anacmendes</div>
+            </div>
+          </a>
+          <div class="contato-channel">
+            <div class="channel-icon">
+              <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <div class="channel-label">Endereço</div>
+              <div class="channel-value">Av. Paulista, 1000 — São Paulo, SP</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="reveal reveal-delay-2">
+        <div class="contato-form">
+          <div id="form-fields">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nome">Nome completo</label>
+                <input type="text" id="nome" placeholder="Seu nome">
+              </div>
+              <div class="form-group">
+                <label for="telefone">Telefone / WhatsApp</label>
+                <input type="tel" id="telefone" placeholder="(11) 99999-9999">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" placeholder="seu@email.com">
+            </div>
+            <div class="form-group">
+              <label for="assunto">Área de Interesse</label>
+              <input type="text" id="assunto" placeholder="Ex: Direito de Família, Trabalhista…">
+            </div>
+            <div class="form-group">
+              <label for="mensagem">Mensagem</label>
+              <textarea id="mensagem" rows="4" placeholder="Descreva brevemente sua situação…"></textarea>
+            </div>
+            <button class="btn-primary form-submit" onclick="handleSubmit()">
+              <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              Enviar Mensagem
+            </button>
+            <p class="form-note">Suas informações são tratadas com total confidencialidade conforme a LGPD.</p>
+          </div>
+          <div class="form-success" id="form-success">
+            <svg width="48" height="48" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <h3>Mensagem enviada!</h3>
+            <p>Agradecemos o contato. Retornaremos em até 24 horas úteis.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-logo">Dra. Ana Carolina <span>Mendes</span></div>
+        <div class="footer-oab">OAB/SP 123.456 — Advocacia</div>
+      </div>
+      <div class="footer-socials">
+        <a href="https://wa.me/5511999999999" target="_blank" class="footer-social" title="WhatsApp">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        </a>
+        <a href="https://instagram.com/dra.anacmendes" target="_blank" class="footer-social" title="Instagram">
+          <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="mailto:contato@anacmendes.adv.br" class="footer-social" title="E-mail">
+          <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </a>
+      </div>
+      <div class="footer-links">
+        <a href="#sobre">Sobre</a>
+        <a href="#areas">Áreas</a>
+        <a href="#contato">Contato</a>
+        <a href="#">Política de Privacidade</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2025 Dra. Ana Carolina Mendes — OAB/SP 123.456. Todos os direitos reservados.</p>
+      <p class="footer-copy">Desenvolvido com respeito ao Código de Ética e Disciplina da OAB.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/5511999999999?text=Olá, gostaria de uma consulta jurídica." target="_blank" class="whatsapp-float" title="Falar no WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script>
+  // Nav scroll
+  const nav = document.getElementById('main-nav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 60);
+  });
+
+  // Mobile menu
+  function toggleMenu() {
+    document.getElementById('mobile-menu').classList.toggle('open');
+  }
+
+  // FAQ accordion
+  function toggleFaq(btn) {
+    const answer = btn.nextElementSibling;
+    const isActive = btn.classList.contains('active');
+    document.querySelectorAll('.faq-question.active').forEach(q => {
+      q.classList.remove('active');
+      q.nextElementSibling.classList.remove('open');
+    });
+    if (!isActive) {
+      btn.classList.add('active');
+      answer.classList.add('open');
+    }
+  }
+
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  revealEls.forEach(el => observer.observe(el));
+
+  // Form
+  function handleSubmit() {
+    const nome = document.getElementById('nome').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const mensagem = document.getElementById('mensagem').value.trim();
+    if (!nome || !email || !mensagem) {
+      alert('Por favor, preencha nome, e-mail e mensagem.');
+      return;
+    }
+    // In production, connect to a backend / EmailJS / Formspree
+    const subject = encodeURIComponent('Contato via Site — ' + nome);
+    const body = encodeURIComponent(
+      'Nome: ' + nome + '\n' +
+      'E-mail: ' + email + '\n' +
+      'Telefone: ' + document.getElementById('telefone').value + '\n' +
+      'Assunto: ' + document.getElementById('assunto').value + '\n\n' +
+      'Mensagem:\n' + mensagem
+    );
+    window.location.href = 'mailto:contato@anacmendes.adv.br?subject=' + subject + '&body=' + body;
+    document.getElementById('form-fields').style.display = 'none';
+    document.getElementById('form-success').style.display = 'block';
+  }
+
+  // Phone mask
+  document.getElementById('telefone').addEventListener('input', function(e) {
+    let v = e.target.value.replace(/\D/g, '').slice(0, 11);
+    if (v.length > 6) v = '(' + v.slice(0,2) + ') ' + v.slice(2,7) + '-' + v.slice(7);
+    else if (v.length > 2) v = '(' + v.slice(0,2) + ') ' + v.slice(2);
+    else if (v.length > 0) v = '(' + v;
+    e.target.value = v;
+  });
+</script>
+</body>
+</html>

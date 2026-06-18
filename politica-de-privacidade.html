@@ -1,0 +1,1692 @@
+
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Política de Privacidade — Silvana Sousa Advocacia. Saiba como tratamos seus dados pessoais em conformidade com a LGPD (Lei nº 13.709/2018).">
+<meta name="robots" content="noindex, follow">
+<title>Política de Privacidade | Silvana Sousa Advocacia</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --navy:        #0D1B2E;
+    --navy-mid:    #162540;
+    --navy-light:  #1E3A5F;
+    --gold:        #B8972A;
+    --gold-light:  #D4AF4A;
+    --gold-pale:   #F5EDD4;
+    --white:       #FFFFFF;
+    --off-white:   #F7F5F0;
+    --grey-light:  #E8E4DC;
+    --grey-mid:    #8A8680;
+    --text-dark:   #1A1A1A;
+    --text-mid:    #4A4A4A;
+    --font-display: 'Cormorant Garamond', serif;
+    --font-body:    'Inter', sans-serif;
+    --shadow-sm:   0 2px 12px rgba(13,27,46,0.07);
+    --shadow-md:   0 8px 32px rgba(13,27,46,0.11);
+    --transition:  all 0.3s cubic-bezier(0.4,0,0.2,1);
+    --radius:      3px;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; font-size: 16px; }
+
+  body {
+    font-family: var(--font-body);
+    color: var(--text-dark);
+    background: var(--white);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: var(--navy-light); text-decoration: none; transition: var(--transition); }
+  a:hover { color: var(--gold); }
+  img { max-width: 100%; display: block; }
+
+  /* ─── LAYOUT ─── */
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* ─── NAV ─── */
+  .site-nav {
+    background: var(--navy);
+    padding: 18px 0;
+    position: sticky; top: 0; z-index: 50;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.25);
+  }
+  .nav-inner {
+    max-width: 900px;
+    margin: 0 auto; padding: 0 24px;
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 16px;
+  }
+  .nav-logo {
+    font-family: var(--font-display);
+    font-size: 1.25rem; font-weight: 500;
+    color: var(--white);
+    white-space: nowrap;
+  }
+  .nav-logo span { color: var(--gold); }
+  .nav-back {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 12px; font-weight: 500;
+    letter-spacing: 0.1em; text-transform: uppercase;
+    color: rgba(255,255,255,0.6);
+    border: 1px solid rgba(255,255,255,0.15);
+    padding: 7px 16px; border-radius: var(--radius);
+    transition: var(--transition);
+    white-space: nowrap;
+  }
+  .nav-back:hover { color: var(--gold); border-color: rgba(184,151,42,0.5); }
+
+  /* ─── HERO HEADER ─── */
+  .page-hero {
+    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+    padding: 72px 0 64px;
+    position: relative;
+    overflow: hidden;
+  }
+  .page-hero::before {
+    content: '';
+    position: absolute; inset: 0;
+    background-image:
+      repeating-linear-gradient(90deg, transparent, transparent 59px, rgba(184,151,42,0.04) 60px),
+      repeating-linear-gradient(0deg,  transparent, transparent 59px, rgba(184,151,42,0.04) 60px);
+    pointer-events: none;
+  }
+  .page-hero::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  }
+  .page-hero-inner { position: relative; z-index: 2; }
+  .hero-eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 11px; font-weight: 600;
+    letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 16px;
+  }
+  .hero-eyebrow::before {
+    content: '';
+    display: block; width: 28px; height: 1px;
+    background: var(--gold);
+  }
+  .page-title {
+    font-family: var(--font-display);
+    font-size: clamp(2.2rem, 5vw, 3.2rem);
+    font-weight: 400;
+    color: var(--white);
+    line-height: 1.15;
+    margin-bottom: 16px;
+  }
+  .page-title em { font-style: italic; color: var(--gold-light); }
+  .page-subtitle {
+    font-size: 0.95rem;
+    color: rgba(255,255,255,0.6);
+    max-width: 520px;
+    line-height: 1.7;
+    margin-bottom: 28px;
+  }
+  .hero-meta {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(184,151,42,0.12);
+    border: 1px solid rgba(184,151,42,0.25);
+    border-radius: var(--radius);
+    padding: 8px 16px;
+  }
+  .hero-meta svg { color: var(--gold); flex-shrink: 0; }
+  .hero-meta span {
+    font-size: 12px; font-weight: 500;
+    color: rgba(255,255,255,0.75);
+    letter-spacing: 0.04em;
+  }
+
+  /* ─── TOC ─── */
+  .toc-card {
+    background: var(--off-white);
+    border: 1px solid var(--grey-light);
+    border-left: 3px solid var(--gold);
+    border-radius: var(--radius);
+    padding: 28px 32px;
+    margin: 48px 0 0;
+  }
+  .toc-title {
+    font-family: var(--font-display);
+    font-size: 1.1rem; font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 16px;
+    display: flex; align-items: center; gap: 8px;
+  }
+  .toc-title svg { color: var(--gold); }
+  .toc-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 6px 24px;
+  }
+  .toc-list li a {
+    font-size: 13px; color: var(--text-mid);
+    display: flex; align-items: center; gap: 6px;
+    padding: 4px 0;
+    border-bottom: 1px solid transparent;
+    transition: var(--transition);
+  }
+  .toc-list li a::before {
+    content: '';
+    display: block; width: 4px; height: 4px;
+    background: var(--gold);
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+  .toc-list li a:hover { color: var(--navy); border-color: var(--gold-pale); }
+
+  /* ─── MAIN CONTENT ─── */
+  .policy-body {
+    padding: 64px 0 80px;
+  }
+
+  .policy-section {
+    padding: 48px 0;
+    border-bottom: 1px solid var(--grey-light);
+    scroll-margin-top: 80px;
+  }
+  .policy-section:last-of-type { border-bottom: none; }
+
+  .section-number {
+    font-size: 11px; font-weight: 600;
+    letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 8px;
+    display: flex; align-items: center; gap: 8px;
+  }
+  .section-number::after {
+    content: '';
+    flex: 1; max-width: 32px; height: 1px;
+    background: var(--gold);
+  }
+
+  .policy-section h2 {
+    font-family: var(--font-display);
+    font-size: clamp(1.5rem, 3vw, 1.9rem);
+    font-weight: 500;
+    color: var(--navy);
+    margin-bottom: 20px;
+    line-height: 1.25;
+  }
+
+  .policy-section p {
+    font-size: 0.94rem;
+    color: var(--text-mid);
+    line-height: 1.85;
+    margin-bottom: 14px;
+  }
+  .policy-section p:last-child { margin-bottom: 0; }
+
+  /* Highlight box */
+  .highlight-box {
+    background: var(--off-white);
+    border-left: 3px solid var(--navy);
+    border-radius: 0 var(--radius) var(--radius) 0;
+    padding: 20px 24px;
+    margin: 20px 0;
+    font-size: 0.9rem;
+    color: var(--text-mid);
+    line-height: 1.75;
+    font-style: italic;
+  }
+
+  /* Data list — cards */
+  .data-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 12px;
+    margin: 24px 0;
+  }
+  .data-chip {
+    display: flex; align-items: center; gap: 10px;
+    background: var(--white);
+    border: 1px solid var(--grey-light);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    font-size: 13px; font-weight: 500;
+    color: var(--navy);
+    box-shadow: var(--shadow-sm);
+  }
+  .data-chip svg { color: var(--gold); flex-shrink: 0; }
+
+  /* Purpose list */
+  .purpose-list {
+    list-style: none;
+    margin: 20px 0;
+    display: flex; flex-direction: column; gap: 10px;
+  }
+  .purpose-list li {
+    display: flex; align-items: flex-start; gap: 12px;
+    font-size: 0.93rem; color: var(--text-mid);
+    line-height: 1.6;
+  }
+  .purpose-list li .icon-wrap {
+    width: 32px; height: 32px; flex-shrink: 0;
+    background: rgba(13,27,46,0.05);
+    border-radius: var(--radius);
+    display: flex; align-items: center; justify-content: center;
+    color: var(--navy);
+    margin-top: 1px;
+  }
+
+  /* Rights list */
+  .rights-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 14px;
+    margin: 24px 0;
+  }
+  .right-card {
+    background: var(--white);
+    border: 1px solid var(--grey-light);
+    border-top: 2px solid var(--navy);
+    border-radius: var(--radius);
+    padding: 20px 20px 18px;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+  }
+  .right-card:hover { box-shadow: var(--shadow-md); border-top-color: var(--gold); }
+  .right-card h3 {
+    font-size: 13px; font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 6px;
+    display: flex; align-items: center; gap: 8px;
+  }
+  .right-card h3 svg { color: var(--gold); }
+  .right-card p { font-size: 12.5px; color: var(--grey-mid); line-height: 1.65; }
+
+  /* Cookie section */
+  .cookie-bar {
+    display: flex; align-items: flex-start; gap: 16px;
+    background: var(--navy);
+    border-radius: var(--radius);
+    padding: 24px 28px;
+    margin: 24px 0;
+  }
+  .cookie-bar svg { color: var(--gold); flex-shrink: 0; margin-top: 2px; }
+
+  .cookie-bar-text p { color: rgba(255,255,255,0.75); font-size: 0.88rem; line-height: 1.7; margin: 0; }
+
+  /* Contact section */
+  .contact-info-box {
+    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+    border-radius: var(--radius);
+    padding: 32px 36px;
+    margin: 24px 0;
+    position: relative; overflow: hidden;
+  }
+  .contact-info-box::before {
+    content: '';
+    position: absolute;
+    top: -40px; right: -40px;
+    width: 160px; height: 160px;
+    background: radial-gradient(circle, rgba(184,151,42,0.12) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .contact-info-box h3 {
+    font-family: var(--font-display);
+    font-size: 1.15rem; font-weight: 500;
+    color: var(--white);
+    margin-bottom: 16px;
+    position: relative;
+  }
+  .contact-row {
+    display: flex; align-items: center; gap: 12px;
+    margin-bottom: 10px;
+    position: relative;
+  }
+  .contact-row:last-child { margin-bottom: 0; }
+  .contact-icon {
+    width: 34px; height: 34px; flex-shrink: 0;
+    border: 1px solid rgba(184,151,42,0.3);
+    border-radius: var(--radius);
+    display: flex; align-items: center; justify-content: center;
+    color: var(--gold);
+  }
+  .contact-label {
+    font-size: 10px; font-weight: 600;
+    letter-spacing: 0.12em; text-transform: uppercase;
+    color: rgba(255,255,255,0.4);
+  }
+  .contact-value {
+    font-size: 13.5px; font-weight: 500;
+    color: rgba(255,255,255,0.85);
+  }
+
+  /* Changes section */
+  .changes-note {
+    display: flex; gap: 14px;
+    background: var(--gold-pale);
+    border: 1px solid rgba(184,151,42,0.25);
+    border-radius: var(--radius);
+    padding: 20px 24px;
+    margin: 20px 0;
+  }
+  .changes-note svg { color: var(--gold); flex-shrink: 0; margin-top: 2px; }
+  .changes-note p { font-size: 0.88rem; color: var(--text-mid); line-height: 1.7; margin: 0; }
+
+  /* Date badge */
+  .date-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--navy);
+    color: var(--white);
+    font-size: 13px; font-weight: 500;
+    padding: 10px 20px;
+    border-radius: var(--radius);
+    margin-top: 12px;
+  }
+  .date-badge svg { color: var(--gold); }
+
+  /* ─── FOOTER ─── */
+  .page-footer {
+    background: #080F1A;
+    border-top: 1px solid rgba(255,255,255,0.06);
+    padding: 32px 0 20px;
+  }
+  .footer-content {
+    display: flex; align-items: center; justify-content: space-between;
+    flex-wrap: wrap; gap: 16px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+    margin-bottom: 16px;
+  }
+  .footer-logo {
+    font-family: var(--font-display);
+    font-size: 1.15rem; font-weight: 400;
+    color: rgba(255,255,255,0.8);
+  }
+  .footer-logo span { color: var(--gold); }
+  .footer-oab {
+    font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase;
+    color: rgba(255,255,255,0.3);
+    margin-top: 3px;
+  }
+  .footer-copy {
+    font-size: 11px; color: rgba(255,255,255,0.2);
+    text-align: center; letter-spacing: 0.05em;
+  }
+
+  /* ─── BACK TO TOP ─── */
+  .back-top {
+    position: fixed;
+    bottom: 28px; right: 28px;
+    width: 44px; height: 44px;
+    background: var(--navy);
+    border: 1px solid rgba(184,151,42,0.3);
+    border-radius: var(--radius);
+    display: flex; align-items: center; justify-content: center;
+    color: var(--gold);
+    cursor: pointer;
+    opacity: 0; pointer-events: none;
+    transition: var(--transition);
+    z-index: 40;
+  }
+  .back-top.visible { opacity: 1; pointer-events: all; }
+  .back-top:hover { background: var(--navy-mid); transform: translateY(-2px); }
+
+  /* ─── RESPONSIVE ─── */
+  @media (max-width: 640px) {
+    .toc-card { padding: 20px; }
+    .toc-list { grid-template-columns: 1fr; }
+    .data-grid { grid-template-columns: 1fr 1fr; }
+    .rights-grid { grid-template-columns: 1fr; }
+    .contact-info-box { padding: 24px 20px; }
+    .cookie-bar { flex-direction: column; gap: 10px; }
+    .nav-inner { gap: 12px; }
+    .nav-logo { font-size: 1.05rem; }
+  }
+
+  @media (max-width: 420px) {
+    .data-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="site-nav">
+  <div class="nav-inner">
+    <div class="nav-logo">Silvana Sousa <span>Advocacia</span></div>
+    <a href="index.html" class="nav-back">
+      <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M19 12H5m7-7-7 7 7 7"/></svg>
+      Voltar ao site
+    </a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="page-hero">
+  <div class="container page-hero-inner">
+    <div class="hero-eyebrow">Documento Legal</div>
+    <h1 class="page-title">Política de <em>Privacidade</em></h1>
+    <p class="page-subtitle">Comprometemo-nos com a transparência no tratamento de seus dados pessoais, em plena conformidade com a Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018).</p>
+    <div class="hero-meta">
+      <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+      <span>Última atualização: Junho de 2026</span>
+    </div>
+
+    <!-- Table of Contents -->
+    <div class="toc-card">
+      <div class="toc-title">
+        <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+        Índice
+      </div>
+      <ul class="toc-list">
+        <li><a href="#introducao">Introdução</a></li>
+        <li><a href="#dados-coletados">Dados Coletados</a></li>
+        <li><a href="#finalidade">Finalidade do Tratamento</a></li>
+        <li><a href="#compartilhamento">Compartilhamento de Dados</a></li>
+        <li><a href="#seguranca">Armazenamento e Segurança</a></li>
+        <li><a href="#direitos">Direitos do Titular</a></li>
+        <li><a href="#cookies">Cookies</a></li>
+        <li><a href="#contato-privacidade">Contato — Privacidade</a></li>
+        <li><a href="#alteracoes">Alterações desta Política</a></li>
+        <li><a href="#atualizacao">Última Atualização</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<!-- POLICY BODY -->
+<main class="policy-body">
+  <div class="container">
+
+    <!-- 1. INTRODUÇÃO -->
+    <section class="policy-section" id="introducao">
+      <div class="section-number">01</div>
+      <h2>Introdução</h2>
+      <p>
+        A <strong>Silvana Sousa Advocacia</strong> tem como fundamento o respeito à privacidade e à proteção dos dados pessoais de todos que interagem com nossos canais de atendimento e serviços. Esta Política de Privacidade descreve, de forma transparente e acessível, como coletamos, utilizamos, armazenamos e protegemos as informações fornecidas por nossos clientes e visitantes.
+      </p>
+      <p>
+        Esta política está elaborada em conformidade com a <strong>Lei Geral de Proteção de Dados Pessoais — LGPD (Lei nº 13.709/2018)</strong> e demais normas aplicáveis, refletindo nosso compromisso ético com a segurança das informações e com os princípios que regem o exercício da advocacia no Brasil.
+      </p>
+      <div class="highlight-box">
+        "Ao utilizar nosso site, formulários de contato ou qualquer canal de comunicação, o usuário manifesta ciência sobre as práticas descritas nesta Política de Privacidade."
+      </div>
+      <p>
+        Recomendamos a leitura integral deste documento. Em caso de dúvidas, nossa equipe está disponível pelos canais indicados na seção de contato.
+      </p>
+    </section>
+
+    <!-- 2. DADOS COLETADOS -->
+    <section class="policy-section" id="dados-coletados">
+      <div class="section-number">02</div>
+      <h2>Dados Coletados</h2>
+      <p>
+        Os dados pessoais tratados pela Silvana Sousa Advocacia são aqueles fornecidos voluntariamente pelo próprio titular, por meio do formulário de contato disponível no site ou por outros canais de comunicação disponibilizados para atendimento ao cliente.
+      </p>
+      <p>Os dados que podem ser coletados incluem:</p>
+      <div class="data-grid">
+        <div class="data-chip">
+          <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          Nome completo
+        </div>
+        <div class="data-chip">
+          <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8a19.79 19.79 0 01-3.07-8.63A2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92v2z"/></svg>
+          Telefone
+        </div>
+        <div class="data-chip">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+          WhatsApp
+        </div>
+        <div class="data-chip">
+          <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          Endereço de e-mail
+        </div>
+        <div class="data-chip" style="grid-column: span 1;">
+          <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          Mensagens enviadas
+        </div>
+      </div>
+      <p>
+        Não coletamos, de forma ativa, dados sensíveis — como origem racial, convicções religiosas, dados de saúde ou posicionamentos políticos — salvo quando voluntariamente informados pelo titular no contexto de uma consulta jurídica específica, hipótese em que o tratamento será realizado com base legal adequada prevista na LGPD.
+      </p>
+    </section>
+
+    <!-- 3. FINALIDADE -->
+    <section class="policy-section" id="finalidade">
+      <div class="section-number">03</div>
+      <h2>Finalidade do Tratamento dos Dados</h2>
+      <p>
+        Os dados pessoais coletados são utilizados exclusivamente para as finalidades que fundamentaram sua coleta, em estrita observância ao princípio da finalidade previsto no artigo 6º da LGPD. Abaixo estão as finalidades aplicáveis:
+      </p>
+      <ul class="purpose-list">
+        <li>
+          <div class="icon-wrap">
+            <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+          </div>
+          <span><strong>Atendimento ao cliente:</strong> identificação, comunicação e gestão do relacionamento com o titular dos dados durante a prestação dos serviços jurídicos.</span>
+        </li>
+        <li>
+          <div class="icon-wrap">
+            <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07"/><path d="M2 2l20 20"/></svg>
+          </div>
+          <span><strong>Retorno de contato solicitado:</strong> resposta a mensagens, agendamento de consultas e continuidade de conversas iniciadas pelo próprio titular.</span>
+        </li>
+        <li>
+          <div class="icon-wrap">
+            <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <span><strong>Prestação de serviços jurídicos:</strong> elaboração de documentos, peças processuais, consultas e demais atividades inerentes ao exercício da advocacia, conforme a demanda do cliente.</span>
+        </li>
+        <li>
+          <div class="icon-wrap">
+            <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          </div>
+          <span><strong>Cumprimento de obrigações legais:</strong> quando exigido por determinação legal, judicial ou regulatória, incluindo eventuais comunicações a órgãos competentes nos limites previstos em lei.</span>
+        </li>
+      </ul>
+      <p>
+        Os dados não serão utilizados para fins distintos daqueles que motivaram sua coleta, salvo mediante novo consentimento do titular ou com fundamento em outra base legal prevista na LGPD.
+      </p>
+    </section>
+
+    <!-- 4. COMPARTILHAMENTO -->
+    <section class="policy-section" id="compartilhamento">
+      <div class="section-number">04</div>
+      <h2>Compartilhamento de Dados</h2>
+      <p>
+        A <strong>Silvana Sousa Advocacia</strong> não vende, aluga, cede ou comercializa dados pessoais a terceiros, sob qualquer circunstância. A confidencialidade das informações dos clientes é um imperativo ético que integra o exercício da advocacia, conforme previsto no Código de Ética e Disciplina da OAB.
+      </p>
+      <p>
+        O compartilhamento de dados poderá ocorrer, de forma limitada e justificada, nas seguintes situações:
+      </p>
+      <ul class="purpose-list">
+        <li>
+          <div class="icon-wrap">
+            <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          </div>
+          <span><strong>Por determinação legal ou judicial:</strong> quando houver obrigação legalmente imposta, como requisições de autoridades competentes, decisões judiciais ou cumprimento de deveres previstos em legislação específica.</span>
+        </li>
+        <li>
+          <div class="icon-wrap">
+            <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M13 6h3a2 2 0 012 2v7"/><line x1="6" y1="9" x2="6" y2="21"/></svg>
+          </div>
+          <span><strong>Para a adequada prestação dos serviços jurídicos:</strong> em casos estritamente necessários, como contato com peritos, serventuários da justiça ou outros profissionais envolvidos diretamente no caso do cliente, sempre em caráter confidencial.</span>
+        </li>
+      </ul>
+      <p>
+        Em qualquer hipótese de compartilhamento, serão adotadas as cautelas necessárias para assegurar que os dados sejam tratados com o mesmo nível de sigilo e proteção exigido nesta política.
+      </p>
+    </section>
+
+    <!-- 5. SEGURANÇA -->
+    <section class="policy-section" id="seguranca">
+      <div class="section-number">05</div>
+      <h2>Armazenamento e Segurança</h2>
+      <p>
+        A Silvana Sousa Advocacia adota medidas técnicas e organizacionais adequadas para proteger os dados pessoais contra acesso não autorizado, uso indevido, divulgação, alteração ou destruição.
+      </p>
+      <ul class="purpose-list">
+        <li>
+          <div class="icon-wrap">
+            <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+          </div>
+          <span><strong>Controle de acesso:</strong> os dados são acessíveis apenas por pessoas autorizadas e com necessidade justificada para o desempenho de suas funções.</span>
+        </li>
+        <li>
+          <div class="icon-wrap">
+            <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <span><strong>Canais seguros:</strong> a comunicação de dados sensíveis é realizada por meios que garantem confidencialidade e integridade das informações transmitidas.</span>
+        </li>
+        <li>
+          <div class="icon-wrap">
+            <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <span><strong>Retenção limitada:</strong> os dados são armazenados pelo tempo estritamente necessário para a finalidade que originou sua coleta ou pelo prazo legal aplicável, após o qual são descartados de forma segura.</span>
+        </li>
+      </ul>
+      <p>
+        Embora sejam empregados esforços constantes para preservar a segurança das informações, nenhum sistema de transmissão ou armazenamento é absolutamente inviolável. Caso identifique qualquer uso indevido de seus dados, solicitamos que entre em contato conosco imediatamente pelos canais indicados nesta política.
+      </p>
+    </section>
+
+    <!-- 6. DIREITOS DO TITULAR -->
+    <section class="policy-section" id="direitos">
+      <div class="section-number">06</div>
+      <h2>Direitos do Titular dos Dados</h2>
+      <p>
+        Nos termos do artigo 18 da LGPD, o titular dos dados pessoais possui os seguintes direitos, que podem ser exercidos a qualquer momento mediante solicitação aos nossos canais de atendimento:
+      </p>
+      <div class="rights-grid">
+        <div class="right-card">
+          <h3>
+            <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            Confirmação e Acesso
+          </h3>
+          <p>Obter a confirmação da existência de tratamento de seus dados e acessar as informações coletadas sobre você.</p>
+        </div>
+        <div class="right-card">
+          <h3>
+            <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+            Correção
+          </h3>
+          <p>Solicitar a atualização ou retificação de dados incompletos, inexatos ou desatualizados.</p>
+        </div>
+        <div class="right-card">
+          <h3>
+            <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6m3 0V4a1 1 0 011-1h4a1 1 0 011 1v2"/></svg>
+            Exclusão
+          </h3>
+          <p>Requerer a eliminação de dados desnecessários ou tratados sem base legal, nos limites permitidos pela legislação.</p>
+        </div>
+        <div class="right-card">
+          <h3>
+            <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+            Portabilidade
+          </h3>
+          <p>Solicitar a portabilidade dos seus dados a outro fornecedor de serviço ou produto, respeitados os segredos comerciais e industriais.</p>
+        </div>
+        <div class="right-card">
+          <h3>
+            <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/></svg>
+            Revogação do Consentimento
+          </h3>
+          <p>Retirar o consentimento previamente concedido, sem prejuízo da licitude do tratamento realizado antes da revogação.</p>
+        </div>
+        <div class="right-card">
+          <h3>
+            <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/></svg>
+            Informação sobre Compartilhamento
+          </h3>
+          <p>Ser informado sobre as entidades públicas e privadas com as quais seus dados foram ou poderão ser compartilhados.</p>
+        </div>
+      </div>
+      <p>
+        Para exercer qualquer um desses direitos, entre em contato conosco pelos canais informados na seção <a href="#contato-privacidade">Contato — Privacidade</a>. Responderemos à sua solicitação no prazo legal aplicável.
+      </p>
+    </section>
+
+    <!-- 7. COOKIES -->
+    <section class="policy-section" id="cookies">
+      <div class="section-number">07</div>
+      <h2>Cookies</h2>
+      <p>
+        Nosso site pode utilizar <em>cookies</em> — pequenos arquivos de texto armazenados no dispositivo do usuário — com o objetivo de melhorar a experiência de navegação e coletar dados estatísticos de acesso de forma agregada e anonimizada.
+      </p>
+      <div class="cookie-bar">
+        <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4m0-4h.01"/></svg>
+        <div class="cookie-bar-text">
+          <p>Os cookies utilizados neste site têm finalidade estritamente técnica ou analítica, não sendo empregados para rastrear o comportamento do usuário em outros sites, exibir publicidade personalizada ou realizar tratamento de dados para finalidades não relacionadas à navegação no próprio site.</p>
+        </div>
+      </div>
+      <p>
+        O usuário pode, a qualquer momento, configurar seu navegador para recusar cookies ou para ser notificado quando um cookie for enviado. No entanto, a desativação de cookies pode impactar algumas funcionalidades do site. Consulte as configurações do seu navegador para gerenciar suas preferências.
+      </p>
+    </section>
+
+
+    <!-- 8. CONTATO PRIVACIDADE -->
+    <section class="policy-section" id="contato-privacidade">
+      <div class="section-number">08</div>
+      <h2>Contato para Assuntos de Privacidade</h2>
+      <p>
+        Solicitações, dúvidas ou reclamações relacionadas à proteção de dados pessoais e ao exercício dos direitos previstos na LGPD poderão ser encaminhadas diretamente pelos nossos canais oficiais de atendimento:
+      </p>
+      <div class="contact-info-box">
+        <h3>Silvana Sousa Advocacia</h3>
+        <div class="contact-row">
+          <div class="contact-icon">
+            <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div>
+            <div class="contact-label">E-mail</div>
+            <div class="contact-value">contato@silvanasousa.adv.br</div>
+          </div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8a19.79 19.79 0 01-3.07-8.63A2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/></svg>
+          </div>
+          <div>
+            <div class="contact-label">WhatsApp / Telefone</div>
+            <div class="contact-value">(11) 99999-9999</div>
+          </div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-icon">
+            <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <div class="contact-label">Endereço do escritório</div>
+            <div class="contact-value">Av. Paulista, 1000 — São Paulo, SP</div>
+          </div>
+        </div>
+      </div>
+      <p>
+        Nos comprometemos a analisar as solicitações recebidas e a respondê-las dentro do prazo razoável, respeitando as disposições da LGPD e demais normas aplicáveis.
+      </p>
+    </section>
+
+    <!-- 9. ALTERAÇÕES -->
+    <section class="policy-section" id="alteracoes">
+      <div class="section-number">09</div>
+      <h2>Alterações desta Política</h2>
+      <p>
+        Esta Política de Privacidade poderá ser atualizada periodicamente para refletir mudanças nas práticas de tratamento de dados, alterações na legislação aplicável — especialmente na LGPD e regulamentações complementares — ou modificações nos serviços prestados.
+      </p>
+      <div class="changes-note">
+        <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+        <p>Sempre que houver modificações relevantes neste documento, a data indicada como "Última Atualização" será revisada. Recomendamos que o usuário consulte esta página periodicamente para se manter informado sobre eventuais atualizações.</p>
+      </div>
+      <p>
+        O uso continuado dos nossos canais de atendimento e serviços após a publicação de alterações nesta política implicará a aceitação dos novos termos. Caso o usuário não concorde com as alterações realizadas, poderá solicitar a exclusão de seus dados pelos canais de contato disponibilizados.
+      </p>
+    </section>
+
+    <!-- 10. DATA DE ATUALIZAÇÃO -->
+    <section class="policy-section" id="atualizacao">
+      <div class="section-number">10</div>
+      <h2>Data da Última Atualização</h2>
+      <p>
+        Este documento foi revisado e está em vigor desde:
+      </p>
+      <div class="date-badge">
+        <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        Última atualização: Junho de 2026
+      </div>
+      <p style="margin-top: 20px;">
+        Esta política está disponível a qualquer momento em nosso site e pode ser solicitada em formato impresso nos canais de atendimento presencial do escritório.
+      </p>
+    </section>
+
+  </div><!-- /container -->
+</main>
+
+<!-- FOOTER -->
+<footer class="page-footer">
+  <div class="container">
+    <div class="footer-content">
+      <div>
+        <div class="footer-logo">Silvana Sousa <span>Advocacia</span></div>
+        <div class="footer-oab">OAB/SP — Advocacia</div>
+      </div>
+      <div style="font-size:12px; color:rgba(255,255,255,0.3); text-align:right; line-height:1.7;">
+        Política elaborada em conformidade com a<br>Lei nº 13.709/2018 — LGPD
+      </div>
+    </div>
+    <p class="footer-copy">© 2026 Silvana Sousa Advocacia. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<!-- BACK TO TOP -->
+<button class="back-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Voltar ao topo">
+  <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+</button>
+
+<script>
+  // Back to top visibility
+  const btn = document.getElementById('backTop');
+  window.addEventListener('scroll', () => {
+    btn.classList.toggle('visible', window.scrollY > 400);
+  });
+</script>
+</body>
+
+
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Política de Privacidade — Silvana Sousa Advocacia. Saiba como tratamos seus dados pessoais em conformidade com a LGPD (Lei nº 13.709/2018).">
+<meta name="robots" content="noindex, follow">
+<title>Política de Privacidade | Silvana Sousa Advocacia</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --navy:        #0D1B2E;
+    --navy-mid:    #162540;
+    --navy-light:  #1E3A5F;
+    --gold:        #B8972A;
+    --gold-light:  #D4AF4A;
+    --gold-pale:   #F5EDD4;
+    --white:       #FFFFFF;
+    --off-white:   #F7F5F0;
+    --grey-light:  #E8E4DC;
+    --grey-mid:    #8A8680;
+    --text-dark:   #1A1A1A;
+    --text-mid:    #4A4A4A;
+    --font-display: 'Cormorant Garamond', serif;
+    --font-body:    'Inter', sans-serif;
+    --shadow-sm:   0 2px 12px rgba(13,27,46,0.07);
+    --shadow-md:   0 8px 32px rgba(13,27,46,0.11);
+    --transition:  all 0.3s cubic-bezier(0.4,0,0.2,1);
+    --radius:      3px;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; font-size: 16px; }
+
+  body {
+    font-family: var(--font-body);
+    color: var(--text-dark);
+    background: var(--white);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: var(--navy-light); text-decoration: none; transition: var(--transition); }
+  a:hover { color: var(--gold); }
+  img { max-width: 100%; display: block; }
+
+  /* ─── LAYOUT ─── */
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* ─── NAV ─── */
+  .site-nav {
+    background: var(--navy);
+    padding: 18px 0;
+    position: sticky; top: 0; z-index: 50;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.25);
+  }
+  .nav-inner {
+    max-width: 900px;
+    margin: 0 auto; padding: 0 24px;
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 16px;
+  }
+  .nav-logo {
+    font-family: var(--font-display);
+    font-size: 1.25rem; font-weight: 500;
+    color: var(--white);
+    white-space: nowrap;
+  }
+  .nav-logo span { color: var(--gold); }
+  .nav-back {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 12px; font-weight: 500;
+    letter-spacing: 0.1em; text-transform: uppercase;
+    color: rgba(255,255,255,0.6);
+    border: 1px solid rgba(255,255,255,0.15);
+    padding: 7px 16px; border-radius: var(--radius);
+    transition: var(--transition);
+    white-space: nowrap;
+  }
+  .nav-back:hover { color: var(--gold); border-color: rgba(184,151,42,0.5); }
+
+  /* ─── HERO HEADER ─── */
+  .page-hero {
+    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+    padding: 72px 0 64px;
+    position: relative;
+    overflow: hidden;
+  }
+  .page-hero::before {
+    content: '';
+    position: absolute; inset: 0;
+    background-image:
+      repeating-linear-gradient(90deg, transparent, transparent 59px, rgba(184,151,42,0.04) 60px),
+      repeating-linear-gradient(0deg,  transparent, transparent 59px, rgba(184,151,42,0.04) 60px);
+    pointer-events: none;
+  }
+  .page-hero::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  }
+  .page-hero-inner { position: relative; z-index: 2; }
+  .hero-eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 11px; font-weight: 600;
+    letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 16px;
+  }
+  .hero-eyebrow::before {
+    content: '';
+    display: block; width: 28px; height: 1px;
+    background: var(--gold);
+  }
+  .page-title {
+    font-family: var(--font-display);
+    font-size: clamp(2.2rem, 5vw, 3.2rem);
+    font-weight: 400;
+    color: var(--white);
+    line-height: 1.15;
+    margin-bottom: 16px;
+  }
+  .page-title em { font-style: italic; color: var(--gold-light); }
+  .page-subtitle {
+    font-size: 0.95rem;
+    color: rgba(255,255,255,0.6);
+    max-width: 520px;
+    line-height: 1.7;
+    margin-bottom: 28px;
+  }
+  .hero-meta {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(184,151,42,0.12);
+    border: 1px solid rgba(184,151,42,0.25);
+    border-radius: var(--radius);
+    padding: 8px 16px;
+  }
+  .hero-meta svg { color: var(--gold); flex-shrink: 0; }
+  .hero-meta span {
+    font-size: 12px; font-weight: 500;
+    color: rgba(255,255,255,0.75);
+    letter-spacing: 0.04em;
+  }
+
+  /* ─── TOC ─── */
+  .toc-card {
+    background: var(--off-white);
+    border: 1px solid var(--grey-light);
+    border-left: 3px solid var(--gold);
+    border-radius: var(--radius);
+    padding: 28px 32px;
+    margin: 48px 0 0;
+  }
+  .toc-title {
+    font-family: var(--font-display);
+    font-size: 1.1rem; font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 16px;
+    display: flex; align-items: center; gap: 8px;
+  }
+  .toc-title svg { color: var(--gold); }
+  .toc-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 6px 24px;
+  }
+  .toc-list li a {
+    font-size: 13px; color: var(--text-mid);
+    display: flex; align-items: center; gap: 6px;
+    padding: 4px 0;
+    border-bottom: 1px solid transparent;
+    transition: var(--transition);
+  }
+  .toc-list li a::before {
+    content: '';
+    display: block; width: 4px; height: 4px;
+    background: var(--gold);
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+  .toc-list li a:hover { color: var(--navy); border-color: var(--gold-pale); }
+
+  /* ─── MAIN CONTENT ─── */
+  .policy-body {
+    padding: 64px 0 80px;
+  }
+
+  .policy-section {
+    padding: 48px 0;
+    border-bottom: 1px solid var(--grey-light);
+    scroll-margin-top: 80px;
+  }
+  .policy-section:last-of-type { border-bottom: none; }
+
+  .section-number {
+    font-size: 11px; font-weight: 600;
+    letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 8px;
+    display: flex; align-items: center; gap: 8px;
+  }
+  .section-number::after {
+    content: '';
+    flex: 1; max-width: 32px; height: 1px;
+    background: var(--gold);
+  }
+
+  .policy-section h2 {
+    font-family: var(--font-display);
+    font-size: clamp(1.5rem, 3vw, 1.9rem);
+    font-weight: 500;
+    color: var(--navy);
+    margin-bottom: 20px;
+    line-height: 1.25;
+  }
+
+  .policy-section p {
+    font-size: 0.94rem;
+    color: var(--text-mid);
+    line-height: 1.85;
+    margin-bottom: 14px;
+  }
+  .policy-section p:last-child { margin-bottom: 0; }
+
+  /* Highlight box */
+  .highlight-box {
+    background: var(--off-white);
+    border-left: 3px solid var(--navy);
+    border-radius: 0 var(--radius) var(--radius) 0;
+    padding: 20px 24px;
+    margin: 20px 0;
+    font-size: 0.9rem;
+    color: var(--text-mid);
+    line-height: 1.75;
+    font-style: italic;
+  }
+
+  /* Data list — cards */
+  .data-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 12px;
+    margin: 24px 0;
+  }
+  .data-chip {
+    display: flex; align-items: center; gap: 10px;
+    background: var(--white);
+    border: 1px solid var(--grey-light);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    font-size: 13px; font-weight: 500;
+    color: var(--navy);
+    box-shadow: var(--shadow-sm);
+  }
+  .data-chip svg { color: var(--gold); flex-shrink: 0; }
+
+  /* Purpose list */
+  .purpose-list {
+    list-style: none;
+    margin: 20px 0;
+    display: flex; flex-direction: column; gap: 10px;
+  }
+  .purpose-list li {
+    display: flex; align-items: flex-start; gap: 12px;
+    font-size: 0.93rem; color: var(--text-mid);
+    line-height: 1.6;
+  }
+  .purpose-list li .icon-wrap {
+    width: 32px; height: 32px; flex-shrink: 0;
+    background: rgba(13,27,46,0.05);
+    border-radius: var(--radius);
+    display: flex; align-items: center; justify-content: center;
+    color: var(--navy);
+    margin-top: 1px;
+  }
+
+  /* Rights list */
+  .rights-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 14px;
+    margin: 24px 0;
+  }
+  .right-card {
+    background: var(--white);
+    border: 1px solid var(--grey-light);
+    border-top: 2px solid var(--navy);
+    border-radius: var(--radius);
+    padding: 20px 20px 18px;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+  }
+  .right-card:hover { box-shadow: var(--shadow-md); border-top-color: var(--gold); }
+  .right-card h3 {
+    font-size: 13px; font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 6px;
+    display: flex; align-items: center; gap: 8px;
+  }
+  .right-card h3 svg { color: var(--gold); }
+  .right-card p { font-size: 12.5px; color: var(--grey-mid); line-height: 1.65; }
+
+  /* Cookie section */
+  .cookie-bar {
+    display: flex; align-items: flex-start; gap: 16px;
+    background: var(--navy);
+    border-radius: var(--radius);
+    padding: 24px 28px;
+    margin: 24px 0;
+  }
+  .cookie-bar svg { color: var(--gold); flex-shrink: 0; margin-top: 2px; }
+
+  .cookie-bar-text p { color: rgba(255,255,255,0.75); font-size: 0.88rem; line-height: 1.7; margin: 0; }
+
+  /* Contact section */
+  .contact-info-box {
+    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+    border-radius: var(--radius);
+    padding: 32px 36px;
+    margin: 24px 0;
+    position: relative; overflow: hidden;
+  }
+  .contact-info-box::before {
+    content: '';
+    position: absolute;
+    top: -40px; right: -40px;
+    width: 160px; height: 160px;
+    background: radial-gradient(circle, rgba(184,151,42,0.12) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .contact-info-box h3 {
+    font-family: var(--font-display);
+    font-size: 1.15rem; font-weight: 500;
+    color: var(--white);
+    margin-bottom: 16px;
+    position: relative;
+  }
+  .contact-row {
+    display: flex; align-items: center; gap: 12px;
+    margin-bottom: 10px;
+    position: relative;
+  }
+  .contact-row:last-child { margin-bottom: 0; }
+  .contact-icon {
+    width: 34px; height: 34px; flex-shrink: 0;
+    border: 1px solid rgba(184,151,42,0.3);
+    border-radius: var(--radius);
+    display: flex; align-items: center; justify-content: center;
+    color: var(--gold);
+  }
+  .contact-label {
+    font-size: 10px; font-weight: 600;
+    letter-spacing: 0.12em; text-transform: uppercase;
+    color: rgba(255,255,255,0.4);
+  }
+  .contact-value {
+    font-size: 13.5px; font-weight: 500;
+    color: rgba(255,255,255,0.85);
+  }
+
+  /* Changes section */
+  .changes-note {
+    display: flex; gap: 14px;
+    background: var(--gold-pale);
+    border: 1px solid rgba(184,151,42,0.25);
+    border-radius: var(--radius);
+    padding: 20px 24px;
+    margin: 20px 0;
+  }
+  .changes-note svg { color: var(--gold); flex-shrink: 0; margin-top: 2px; }
+  .changes-note p { font-size: 0.88rem; color: var(--text-mid); line-height: 1.7; margin: 0; }
+
+  /* Date badge */
+  .date-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--navy);
+    color: var(--white);
+    font-size: 13px; font-weight: 500;
+    padding: 10px 20px;
+    border-radius: var(--radius);
+    margin-top: 12px;
+  }
+  .date-badge svg { color: var(--gold); }
+
+  /* ─── FOOTER ─── */
+  .page-footer {
+    background: #080F1A;
+    border-top: 1px solid rgba(255,255,255,0.06);
+    padding: 32px 0 20px;
+  }
+  .footer-content {
+    display: flex; align-items: center; justify-content: space-between;
+    flex-wrap: wrap; gap: 16px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+    margin-bottom: 16px;
+  }
+  .footer-logo {
+    font-family: var(--font-display);
+    font-size: 1.15rem; font-weight: 400;
+    color: rgba(255,255,255,0.8);
+  }
+  .footer-logo span { color: var(--gold); }
+  .footer-oab {
+    font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase;
+    color: rgba(255,255,255,0.3);
+    margin-top: 3px;
+  }
+  .footer-copy {
+    font-size: 11px; color: rgba(255,255,255,0.2);
+    text-align: center; letter-spacing: 0.05em;
+  }
+
+  /* ─── BACK TO TOP ─── */
+  .back-top {
+    position: fixed;
+    bottom: 28px; right: 28px;
+    width: 44px; height: 44px;
+    background: var(--navy);
+    border: 1px solid rgba(184,151,42,0.3);
+    border-radius: var(--radius);
+    display: flex; align-items: center; justify-content: center;
+    color: var(--gold);
+    cursor: pointer;
+    opacity: 0; pointer-events: none;
+    transition: var(--transition);
+    z-index: 40;
+  }
+  .back-top.visible { opacity: 1; pointer-events: all; }
+  .back-top:hover { background: var(--navy-mid); transform: translateY(-2px); }
+
+  /* ─── RESPONSIVE ─── */
+  @media (max-width: 640px) {
+    .toc-card { padding: 20px; }
+    .toc-list { grid-template-columns: 1fr; }
+    .data-grid { grid-template-columns: 1fr 1fr; }
+    .rights-grid { grid-template-columns: 1fr; }
+    .contact-info-box { padding: 24px 20px; }
+    .cookie-bar { flex-direction: column; gap: 10px; }
+    .nav-inner { gap: 12px; }
+    .nav-logo { font-size: 1.05rem; }
+  }
+
+  @media (max-width: 420px) {
+    .data-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="site-nav">
+  <div class="nav-inner">
+    <div class="nav-logo">Silvana Sousa <span>Advocacia</span></div>
+    <a href="index.html" class="nav-back">
+      <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M19 12H5m7-7-7 7 7 7"/></svg>
+      Voltar ao site
+    </a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="page-hero">
+  <div class="container page-hero-inner">
+    <div class="hero-eyebrow">Documento Legal</div>
+    <h1 class="page-title">Política de <em>Privacidade</em></h1>
+    <p class="page-subtitle">Comprometemo-nos com a transparência no tratamento de seus dados pessoais, em plena conformidade com a Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018).</p>
+    <div class="hero-meta">
+      <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+      <span>Última atualização: Junho de 2026</span>
+    </div>
+
+    <!-- Table of Contents -->
+    <div class="toc-card">
+      <div class="toc-title">
+        <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+        Índice
+      </div>
+      <ul class="toc-list">
+        <li><a href="#introducao">Introdução</a></li>
+        <li><a href="#dados-coletados">Dados Coletados</a></li>
+        <li><a href="#finalidade">Finalidade do Tratamento</a></li>
+        <li><a href="#compartilhamento">Compartilhamento de Dados</a></li>
+        <li><a href="#seguranca">Armazenamento e Segurança</a></li>
+        <li><a href="#direitos">Direitos do Titular</a></li>
+        <li><a href="#cookies">Cookies</a></li>
+        <li><a href="#contato-privacidade">Contato — Privacidade</a></li>
+        <li><a href="#alteracoes">Alterações desta Política</a></li>
+        <li><a href="#atualizacao">Última Atualização</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<!-- POLICY BODY -->
+<main class="policy-body">
+  <div class="container">
+
+    <!-- 1. INTRODUÇÃO -->
+    <section class="policy-section" id="introducao">
+      <div class="section-number">01</div>
+      <h2>Introdução</h2>
+      <p>
+        A <strong>Silvana Sousa Advocacia</strong> tem como fundamento o respeito à privacidade e à proteção dos dados pessoais de todos que interagem com nossos canais de atendimento e serviços. Esta Política de Privacidade descreve, de forma transparente e acessível, como coletamos, utilizamos, armazenamos e protegemos as informações fornecidas por nossos clientes e visitantes.
+      </p>
+      <p>
+        Esta política está elaborada em conformidade com a <strong>Lei Geral de Proteção de Dados Pessoais — LGPD (Lei nº 13.709/2018)</strong> e demais normas aplicáveis, refletindo nosso compromisso ético com a segurança das informações e com os princípios que regem o exercício da advocacia no Brasil.
+      </p>
+      <div class="highlight-box">
+        "Ao utilizar nosso site, formulários de contato ou qualquer canal de comunicação, o usuário manifesta ciência sobre as práticas descritas nesta Política de Privacidade."
+      </div>
+      <p>
+        Recomendamos a leitura integral deste documento. Em caso de dúvidas, nossa equipe está disponível pelos canais indicados na seção de contato.
+      </p>
+    </section>
+
+    <!-- 2. DADOS COLETADOS -->
+    <section class="policy-section" id="dados-coletados">
+      <div class="section-number">02</div>
+      <h2>Dados Coletados</h2>
+      <p>
+        Os dados pessoais tratados pela Silvana Sousa Advocacia são aqueles fornecidos voluntariamente pelo próprio titular, por meio do formulário de contato disponível no site ou por outros canais de comunicação disponibilizados para atendimento ao cliente.
+      </p>
+      <p>Os dados que podem ser coletados incluem:</p>
+      <div class="data-grid">
+        <div class="data-chip">
+          <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          Nome completo
+        </div>
+        <div class="data-chip">
+          <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8a19.79 19.79 0 01-3.07-8.63A2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92v2z"/></svg>
+          Telefone
+        </div>
+        <div class="data-chip">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+          WhatsApp
+        </div>
+        <div class="data-chip">
+          <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          Endereço de e-mail
+        </div>
+        <div class="data-chip" style="grid-column: span 1;">
+          <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          Mensagens enviadas
+        </div>
+      </div>
+      <p>
+        Não coletamos, de forma ativa, dados sensíveis — como origem racial, convicções religiosas, dados de saúde ou posicionamentos políticos — salvo quando voluntariamente informados pelo titular no contexto de uma consulta jurídica específica, hipótese em que o tratamento será realizado com base legal adequada prevista na LGPD.
+      </p>
+    </section>
+
+    <!-- 3. FINALIDADE -->
+    <section class="policy-section" id="finalidade">
+      <div class="section-number">03</div>
+      <h2>Finalidade do Tratamento dos Dados</h2>
+      <p>
+        Os dados pessoais coletados são utilizados exclusivamente para as finalidades que fundamentaram sua coleta, em estrita observância ao princípio da finalidade previsto no artigo 6º da LGPD. Abaixo estão as finalidades aplicáveis:
+      </p>
+      <ul class="purpose-list">
+        <li>
+          <div class="icon-wrap">
+            <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+          </div>
+          <span><strong>Atendimento ao cliente:</strong> identificação, comunicação e gestão do relacionamento com o titular dos dados durante a prestação dos serviços jurídicos.</span>
+        </li>
+        <li>
+          <div class="icon-wrap">
+            <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07"/><path d="M2 2l20 20"/></svg>
+          </div>
+          <span><strong>Retorno de contato solicitado:</strong> resposta a mensagens, agendamento de consultas e continuidade de conversas iniciadas pelo próprio titular.</span>
+        </li>
+        <li>
+          <div class="icon-wrap">
+            <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <span><strong>Prestação de serviços jurídicos:</strong> elaboração de documentos, peças processuais, consultas e demais atividades inerentes ao exercício da advocacia, conforme a demanda do cliente.</span>
+        </li>
+        <li>
+          <div class="icon-wrap">
+            <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          </div>
+          <span><strong>Cumprimento de obrigações legais:</strong> quando exigido por determinação legal, judicial ou regulatória, incluindo eventuais comunicações a órgãos competentes nos limites previstos em lei.</span>
+        </li>
+      </ul>
+      <p>
+        Os dados não serão utilizados para fins distintos daqueles que motivaram sua coleta, salvo mediante novo consentimento do titular ou com fundamento em outra base legal prevista na LGPD.
+      </p>
+    </section>
+
+    <!-- 4. COMPARTILHAMENTO -->
+    <section class="policy-section" id="compartilhamento">
+      <div class="section-number">04</div>
+      <h2>Compartilhamento de Dados</h2>
+      <p>
+        A <strong>Silvana Sousa Advocacia</strong> não vende, aluga, cede ou comercializa dados pessoais a terceiros, sob qualquer circunstância. A confidencialidade das informações dos clientes é um imperativo ético que integra o exercício da advocacia, conforme previsto no Código de Ética e Disciplina da OAB.
+      </p>
+      <p>
+        O compartilhamento de dados poderá ocorrer, de forma limitada e justificada, nas seguintes situações:
+      </p>
+      <ul class="purpose-list">
+        <li>
+          <div class="icon-wrap">
+            <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          </div>
+          <span><strong>Por determinação legal ou judicial:</strong> quando houver obrigação legalmente imposta, como requisições de autoridades competentes, decisões judiciais ou cumprimento de deveres previstos em legislação específica.</span>
+        </li>
+        <li>
+          <div class="icon-wrap">
+            <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M13 6h3a2 2 0 012 2v7"/><line x1="6" y1="9" x2="6" y2="21"/></svg>
+          </div>
+          <span><strong>Para a adequada prestação dos serviços jurídicos:</strong> em casos estritamente necessários, como contato com peritos, serventuários da justiça ou outros profissionais envolvidos diretamente no caso do cliente, sempre em caráter confidencial.</span>
+        </li>
+      </ul>
+      <p>
+        Em qualquer hipótese de compartilhamento, serão adotadas as cautelas necessárias para assegurar que os dados sejam tratados com o mesmo nível de sigilo e proteção exigido nesta política.
+      </p>
+    </section>
+
+    <!-- 5. SEGURANÇA -->
+    <section class="policy-section" id="seguranca">
+      <div class="section-number">05</div>
+      <h2>Armazenamento e Segurança</h2>
+      <p>
+        A Silvana Sousa Advocacia adota medidas técnicas e organizacionais adequadas para proteger os dados pessoais contra acesso não autorizado, uso indevido, divulgação, alteração ou destruição.
+      </p>
+      <ul class="purpose-list">
+        <li>
+          <div class="icon-wrap">
+            <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+          </div>
+          <span><strong>Controle de acesso:</strong> os dados são acessíveis apenas por pessoas autorizadas e com necessidade justificada para o desempenho de suas funções.</span>
+        </li>
+        <li>
+          <div class="icon-wrap">
+            <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <span><strong>Canais seguros:</strong> a comunicação de dados sensíveis é realizada por meios que garantem confidencialidade e integridade das informações transmitidas.</span>
+        </li>
+        <li>
+          <div class="icon-wrap">
+            <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <span><strong>Retenção limitada:</strong> os dados são armazenados pelo tempo estritamente necessário para a finalidade que originou sua coleta ou pelo prazo legal aplicável, após o qual são descartados de forma segura.</span>
+        </li>
+      </ul>
+      <p>
+        Embora sejam empregados esforços constantes para preservar a segurança das informações, nenhum sistema de transmissão ou armazenamento é absolutamente inviolável. Caso identifique qualquer uso indevido de seus dados, solicitamos que entre em contato conosco imediatamente pelos canais indicados nesta política.
+      </p>
+    </section>
+
+    <!-- 6. DIREITOS DO TITULAR -->
+    <section class="policy-section" id="direitos">
+      <div class="section-number">06</div>
+      <h2>Direitos do Titular dos Dados</h2>
+      <p>
+        Nos termos do artigo 18 da LGPD, o titular dos dados pessoais possui os seguintes direitos, que podem ser exercidos a qualquer momento mediante solicitação aos nossos canais de atendimento:
+      </p>
+      <div class="rights-grid">
+        <div class="right-card">
+          <h3>
+            <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            Confirmação e Acesso
+          </h3>
+          <p>Obter a confirmação da existência de tratamento de seus dados e acessar as informações coletadas sobre você.</p>
+        </div>
+        <div class="right-card">
+          <h3>
+            <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+            Correção
+          </h3>
+          <p>Solicitar a atualização ou retificação de dados incompletos, inexatos ou desatualizados.</p>
+        </div>
+        <div class="right-card">
+          <h3>
+            <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6m3 0V4a1 1 0 011-1h4a1 1 0 011 1v2"/></svg>
+            Exclusão
+          </h3>
+          <p>Requerer a eliminação de dados desnecessários ou tratados sem base legal, nos limites permitidos pela legislação.</p>
+        </div>
+        <div class="right-card">
+          <h3>
+            <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+            Portabilidade
+          </h3>
+          <p>Solicitar a portabilidade dos seus dados a outro fornecedor de serviço ou produto, respeitados os segredos comerciais e industriais.</p>
+        </div>
+        <div class="right-card">
+          <h3>
+            <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/></svg>
+            Revogação do Consentimento
+          </h3>
+          <p>Retirar o consentimento previamente concedido, sem prejuízo da licitude do tratamento realizado antes da revogação.</p>
+        </div>
+        <div class="right-card">
+          <h3>
+            <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/></svg>
+            Informação sobre Compartilhamento
+          </h3>
+          <p>Ser informado sobre as entidades públicas e privadas com as quais seus dados foram ou poderão ser compartilhados.</p>
+        </div>
+      </div>
+      <p>
+        Para exercer qualquer um desses direitos, entre em contato conosco pelos canais informados na seção <a href="#contato-privacidade">Contato — Privacidade</a>. Responderemos à sua solicitação no prazo legal aplicável.
+      </p>
+    </section>
+
+    <!-- 7. COOKIES -->
+    <section class="policy-section" id="cookies">
+      <div class="section-number">07</div>
+      <h2>Cookies</h2>
+      <p>
+        Nosso site pode utilizar <em>cookies</em> — pequenos arquivos de texto armazenados no dispositivo do usuário — com o objetivo de melhorar a experiência de navegação e coletar dados estatísticos de acesso de forma agregada e anonimizada.
+      </p>
+      <div class="cookie-bar">
+        <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4m0-4h.01"/></svg>
+        <div class="cookie-bar-text">
+          <p>Os cookies utilizados neste site têm finalidade estritamente técnica ou analítica, não sendo empregados para rastrear o comportamento do usuário em outros sites, exibir publicidade personalizada ou realizar tratamento de dados para finalidades não relacionadas à navegação no próprio site.</p>
+        </div>
+      </div>
+      <p>
+        O usuário pode, a qualquer momento, configurar seu navegador para recusar cookies ou para ser notificado quando um cookie for enviado. No entanto, a desativação de cookies pode impactar algumas funcionalidades do site. Consulte as configurações do seu navegador para gerenciar suas preferências.
+      </p>
+    </section>
+
+
+    <!-- 8. CONTATO PRIVACIDADE -->
+    <section class="policy-section" id="contato-privacidade">
+      <div class="section-number">08</div>
+      <h2>Contato para Assuntos de Privacidade</h2>
+      <p>
+        Solicitações, dúvidas ou reclamações relacionadas à proteção de dados pessoais e ao exercício dos direitos previstos na LGPD poderão ser encaminhadas diretamente pelos nossos canais oficiais de atendimento:
+      </p>
+      <div class="contact-info-box">
+        <h3>Silvana Sousa Advocacia</h3>
+        <div class="contact-row">
+          <div class="contact-icon">
+            <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div>
+            <div class="contact-label">E-mail</div>
+            <div class="contact-value">contato@silvanasousa.adv.br</div>
+          </div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8a19.79 19.79 0 01-3.07-8.63A2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/></svg>
+          </div>
+          <div>
+            <div class="contact-label">WhatsApp / Telefone</div>
+            <div class="contact-value">(11) 99999-9999</div>
+          </div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-icon">
+            <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <div class="contact-label">Endereço do escritório</div>
+            <div class="contact-value">Av. Paulista, 1000 — São Paulo, SP</div>
+          </div>
+        </div>
+      </div>
+      <p>
+        Nos comprometemos a analisar as solicitações recebidas e a respondê-las dentro do prazo razoável, respeitando as disposições da LGPD e demais normas aplicáveis.
+      </p>
+    </section>
+
+    <!-- 9. ALTERAÇÕES -->
+    <section class="policy-section" id="alteracoes">
+      <div class="section-number">09</div>
+      <h2>Alterações desta Política</h2>
+      <p>
+        Esta Política de Privacidade poderá ser atualizada periodicamente para refletir mudanças nas práticas de tratamento de dados, alterações na legislação aplicável — especialmente na LGPD e regulamentações complementares — ou modificações nos serviços prestados.
+      </p>
+      <div class="changes-note">
+        <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+        <p>Sempre que houver modificações relevantes neste documento, a data indicada como "Última Atualização" será revisada. Recomendamos que o usuário consulte esta página periodicamente para se manter informado sobre eventuais atualizações.</p>
+      </div>
+      <p>
+        O uso continuado dos nossos canais de atendimento e serviços após a publicação de alterações nesta política implicará a aceitação dos novos termos. Caso o usuário não concorde com as alterações realizadas, poderá solicitar a exclusão de seus dados pelos canais de contato disponibilizados.
+      </p>
+    </section>
+
+    <!-- 10. DATA DE ATUALIZAÇÃO -->
+    <section class="policy-section" id="atualizacao">
+      <div class="section-number">10</div>
+      <h2>Data da Última Atualização</h2>
+      <p>
+        Este documento foi revisado e está em vigor desde:
+      </p>
+      <div class="date-badge">
+        <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        Última atualização: Junho de 2026
+      </div>
+      <p style="margin-top: 20px;">
+        Esta política está disponível a qualquer momento em nosso site e pode ser solicitada em formato impresso nos canais de atendimento presencial do escritório.
+      </p>
+    </section>
+
+  </div><!-- /container -->
+</main>
+
+<!-- FOOTER -->
+<footer class="page-footer">
+  <div class="container">
+    <div class="footer-content">
+      <div>
+        <div class="footer-logo">Silvana Sousa <span>Advocacia</span></div>
+        <div class="footer-oab">OAB/SP — Advocacia</div>
+      </div>
+      <div style="font-size:12px; color:rgba(255,255,255,0.3); text-align:right; line-height:1.7;">
+        Política elaborada em conformidade com a<br>Lei nº 13.709/2018 — LGPD
+      </div>
+    </div>
+    <p class="footer-copy">© 2026 Silvana Sousa Advocacia. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<!-- BACK TO TOP -->
+<button class="back-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Voltar ao topo">
+  <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+</button>
+
+<script>
+  // Back to top visibility
+  const btn = document.getElementById('backTop');
+  window.addEventListener('scroll', () => {
+    btn.classList.toggle('visible', window.scrollY > 400);
+  });
+</script>
+</body>
+
+>>>>>>> d3a9b51579842ec63c3c34da8f871d4e2fda2cbb
+</html>
